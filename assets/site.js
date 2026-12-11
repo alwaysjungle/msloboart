@@ -17,7 +17,7 @@ const m=location.hash.match(/^#p\/(.+)$/);if(m){const i=A.findIndex(a=>a.s===m[1
 (()=>{const d=document,st=d.getElementById('vstage');if(!st)return;const A=window.ART,P=window.P,S=window.VS,Z=window.VZ;
 let r=0,z=1,f='framed',i=Math.max(0,A.findIndex(a=>a.s==='lone-oak-at-dusk'));const wm=location.hash.match(/^#wall\/([a-z0-9-]+)$/);if(wm){const j=A.findIndex(a=>a.s===wm[1]);if(j>=0)i=j}
 const art=d.getElementById('vart'),mat=art.querySelector('.vmat'),img=d.getElementById('vimg'),sel=d.getElementById('vsel'),dim=d.getElementById('vdim'),sc=[...st.querySelectorAll('.vscene')];
-function draw(){const s=S[r],a=A[i];let[pw,ph]=Z[z];if(a.w>a.h)[pw,ph]=[ph,pw];
+function draw(){const s=S[r],a=A[i];let[pw,ph]=Z[z];if(a.w>a.h)[pw,ph]=[ph,pw];/*RATIOFIT*/{const q=a.w/a.h;if(Math.abs(q-.7468)>.03){const L=Math.max(pw,ph);if(q>=1){pw=L;ph=Math.round(L/q*10)/10}else{ph=L;pw=Math.round(L*q*10)/10}}}
 const fr=f==='framed'?1.25:0,mt=f==='framed'?2:0,ow=pw+2*(fr+mt),oh=ph+2*(fr+mt);
 const c=Math.max(58,s.T+s.G+oh/2),x=(s.W-ow)/2,y=s.F-c-oh/2;
 st.style.aspectRatio=s.W+'/'+s.H;sc.forEach((e,j)=>{if(j===r)e.removeAttribute("hidden");else e.setAttribute("hidden","")});const k=st.clientWidth/s.W;
