@@ -2,7 +2,7 @@
 
 ![MSloboArt — signed M. Slobo fine art prints](img/og_1200x630.jpg)
 
-Static gallery site for **M. Slobo**: 48 signed Texas wall-art prints in three series (Prairie Fables, Oil & Industry, Word Posters), plus three collector sets of three.
+Static gallery site for **M. Slobo**: 56 signed wall-art prints in four series (Prairie Fables, Oil & Industry, Word Posters, and Lumières de France — the Collection Exclusive France featured on [/fr/](https://alwaysjungle.github.io/msloboart/fr/#lumieres)), plus three collector sets of three.
 
 **Live gallery:** https://alwaysjungle.github.io/msloboart/
 
