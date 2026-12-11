@@ -18,8 +18,8 @@ Static gallery site for **M. Slobo**: 48 signed Texas wall-art prints in three s
 - [RSS: new prints](https://alwaysjungle.github.io/msloboart/feed.xml)
 
 ## Shops & follow
-[Threadless](https://msloboart.threadless.com) · [Fine Art America](https://fineartamerica.com/profiles/msloboart) · [Zazzle](https://www.zazzle.com/store/msloboart) · [TeePublic](https://www.teepublic.com/user/msloboart) · Displate (coming soon)
+[Threadless](https://msloboart.threadless.com?utm_source=site&utm_medium=readme&utm_campaign=github) · [Fine Art America](https://fineartamerica.com/profiles/msloboart?utm_source=site&utm_medium=readme&utm_campaign=github) · [Zazzle](https://www.zazzle.com/store/msloboart?utm_source=site&utm_medium=readme&utm_campaign=github) · [TeePublic](https://www.teepublic.com/user/msloboart?utm_source=site&utm_medium=readme&utm_campaign=github) · Displate (coming soon)
 
-[MSloboArt Dispatch on Substack](https://msloboart.substack.com) · [Pinterest](https://www.pinterest.com/msloboart/)
+[MSloboArt Dispatch on Substack](https://msloboart.substack.com?utm_source=site&utm_medium=readme&utm_campaign=github) · [Pinterest](https://www.pinterest.com/msloboart/?utm_source=site&utm_medium=readme&utm_campaign=github)
 
 Images here are web previews only. Artwork made with AI-assisted tools, art-directed by M. Slobo, finished with painterly drips and gold flecks, and signed M. Slobo. Prints, not original paintings. © M. Slobo / MSloboArt. All rights reserved.
