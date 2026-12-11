@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alwaysjungle.github.io/msloboart/sitemap.xml
