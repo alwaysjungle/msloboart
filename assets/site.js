@@ -1,9 +1,9 @@
 (()=>{const A=window.ART,L=window.L,P=window.P,d=document,lb=d.getElementById('lb');if(!lb)return;let cur=0;
-const $=id=>d.getElementById(id);
+const $=id=>d.getElementById(id);const LG=(d.documentElement.lang||'en').slice(0,2);const U=x=>x.includes('utm_')?x:x+(x.includes('?')?'&':'?')+'utm_source=msloboart&utm_medium=gallery&utm_campaign=lightbox_'+LG;{const bb=$('lbbuy'),ls=$('lbs');if(bb&&ls){const fc=ls.parentNode;fc.insertBefore(bb.closest('div'),ls.nextSibling)}}
 function show(i){cur=(i+A.length)%A.length;const a=A[cur];const im=$('lbimg');im.src=P+'img/full/'+a.s+'.jpg';im.width=a.w;im.height=a.h;im.alt=a.t+' — M. Slobo';
-$('lbt').textContent=a.t;$('lbs').textContent=a.se+(a.st?' · '+a.st:'');$('lbl').textContent=a.ln||'';$('lbd').textContent=a.d;$('lbai').textContent=L.ai;
-const b=$('lbbuy');b.innerHTML='';const h=d.createElement('p');h.className='small';h.style.margin='0 0 .3rem';h.style.width='100%';h.textContent=L.buy;b.appendChild(h);
-{const pg=d.createElement('a');pg.href=P+'art/'+a.s+'/';pg.textContent=(L.page||'Full print page');b.appendChild(pg)}L.shops.forEach(([n,u])=>{const x=d.createElement('a');x.href=u;x.rel='noopener';x.target='_blank';x.textContent=n;b.appendChild(x)});$('lbav').textContent=L.avail;
+$('lbt').textContent=a.t;$('lbs').textContent=a.se+(a.st?' · '+a.st:'');$('lbl').textContent=a.ln||'';$('lbd').textContent=a.d.replace(/\s*Signed by the artist M\. Slobo and finished with painterly drips and gold flecks\.\s*/,' ').trim();$('lbai').textContent=L.ai;
+const b=$('lbbuy');b.innerHTML='';const B=(window.BUY||{})[a.s];{const pr=d.createElement('a');pr.className='shopnow';pr.href=B?U(B):P+'art/'+a.s+'/';if(B){pr.rel='noopener';pr.target='_blank'}pr.textContent=L.buy+' →';b.appendChild(pr)}
+{const pg=d.createElement('a');pg.href=P+'art/'+a.s+'/';pg.textContent=(L.page||'Full print page');b.appendChild(pg)}L.shops.forEach(([n,u])=>{const x=d.createElement('a');x.href=U(u);x.rel='noopener';x.target='_blank';x.textContent=n;b.appendChild(x)});$('lbav').textContent=L.avail;
 if(!lb.open)lb.showModal();history.replaceState(null,'','#p/'+a.s);[cur+1,cur-1].forEach(j=>{const k=A[(j+A.length)%A.length];new Image().src=P+'img/full/'+k.s+'.jpg'})}
 function close(){lb.close();history.replaceState(null,'',location.pathname+location.search)}
 d.addEventListener('click',e=>{const o=e.target.closest('.open');if(o){e.preventDefault();show(+o.dataset.i)}});
