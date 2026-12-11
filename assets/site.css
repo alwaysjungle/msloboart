@@ -1,7 +1,7 @@
 :root{--cream:#f4efe6;--paper:#fbf8f2;--ink:#1f1d1a;--soft:#5b554c;--gold:#a8834a;--gold2:#c9a76a;--sig:#d0702a;--line:#e2d8c6;--serif:"Cormorant Garamond","Noto Serif JP",Georgia,serif;--sans:Inter,"Noto Sans JP",system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
 img{max-width:100%;height:auto;display:block}a{color:inherit}h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;letter-spacing:.005em}
-.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.skip{position:absolute;top:8px;inset-inline-start:8px;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.skip:focus{width:auto;height:auto;clip-path:none;background:#fff;padding:8px;z-index:9}
 .top{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1.4rem;padding:.7rem clamp(1rem,4vw,3rem);background:rgba(244,239,230,.93);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .mark{display:flex;align-items:baseline;gap:.6rem;text-decoration:none;margin-right:auto}.sig{font:italic 600 1.7rem/1 var(--serif);color:var(--sig)}.sig.big{font-size:2.6rem}.brand{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--soft)}
 .nav,.langs{display:flex;gap:1rem;font-size:.86rem}.nav a,.langs a{text-decoration:none;color:var(--soft)}.nav a:hover,.langs a:hover{color:var(--ink)}.langs a{font-size:.74rem;letter-spacing:.1em}.langs a[aria-current]{color:var(--gold);font-weight:600}
@@ -48,3 +48,22 @@ figcaption{padding:1.4rem 1.6rem}figcaption h3{font-size:2rem;margin:0}.line{fon
 .lang-ja h1{font-size:clamp(1.6rem,3.6vw,2.6rem);line-height:1.4}.lang-ja body,.lang-ja{line-height:1.85}
 @media(max-width:640px){.nav{order:3;width:100%;justify-content:space-between}.wall{grid-template-columns:1fr 1fr}.f0{grid-column:1/3;grid-row:auto}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* Wave 2: wall visualizer, RTL, KO/AR type */
+.vis .vgrid{display:grid;gap:1.6rem;align-items:start}@media(min-width:960px){.vis .vgrid{grid-template-columns:300px 1fr}}
+.vctl select{width:100%;padding:.6rem;font:inherit;border:1px solid var(--line);background:#fff;color:var(--ink)}
+.vlab{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:1rem 0 .4rem;display:block}
+.vbtns{display:flex;flex-wrap:wrap;gap:.4rem}.vbtns button{font:500 .8rem var(--sans);padding:.5rem .8rem;border:1px solid var(--line);background:#fff;border-radius:99px;cursor:pointer;color:var(--soft)}.vbtns button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}.vbtns button:focus-visible{outline:2px solid var(--gold)}
+.vdim{font-family:var(--serif);font-size:1.15rem;margin:1.1rem 0 .3rem}
+.vstage{position:relative;width:100%;aspect-ratio:168/120;overflow:hidden;border:1px solid var(--line);background:#e9e2d6;box-shadow:0 20px 40px -24px rgba(40,30,15,.5)}
+.vscene{position:absolute;inset:0;width:100%;height:100%}.vscene[hidden]{display:none}
+.vart{position:absolute;box-sizing:border-box;transition:left .35s,top .35s,width .35s,height .35s,padding .35s}
+.vart.framed{background:linear-gradient(135deg,#2a2521,#151210)}.vart.framed .vmat{background:#fbf9f4;box-shadow:inset 0 0 2px rgba(0,0,0,.35)}
+.vmat{width:100%;height:100%;box-sizing:border-box;transition:padding .35s}.vmat img{width:100%;height:100%;object-fit:cover;display:block;max-width:none}
+.vbtn{margin-top:.4rem;cursor:pointer;background:transparent;font:inherit;font-size:.86rem}
+[dir=rtl] .mark{margin-right:0;margin-left:auto}[dir=rtl] .btn{margin:.3rem 0 .3rem .5rem}[dir=rtl] .facts{padding-left:0;padding-right:1.1rem}
+[dir=rtl] dialog#lb{direction:ltr}[dir=rtl] dialog#lb figcaption{direction:rtl;text-align:right}
+.lang-ko{--serif:"Noto Serif KR","Cormorant Garamond",serif;--sans:"Noto Sans KR",Inter,system-ui,sans-serif;word-break:keep-all}
+.lang-ko h1{font-size:clamp(1.7rem,3.8vw,2.8rem);line-height:1.35}
+.lang-ar{--serif:"Noto Naskh Arabic","Cormorant Garamond",serif;--sans:"Noto Sans Arabic",Inter,system-ui,sans-serif}
+.lang-ar h1{font-size:clamp(1.7rem,3.8vw,2.8rem);line-height:1.55}.lang-ar .kicker,.lang-ar .vlab,.lang-ar .meta p{letter-spacing:0}.lang-ar .lede{line-height:1.9}
+[dir=rtl] dialog#lb figcaption{padding-top:2.6rem}[dir=rtl] #lbt,[dir=rtl] #lbl,[dir=rtl] #lbd,[dir=rtl] .meta h3,[dir=rtl] #vdim{unicode-bidi:plaintext}
