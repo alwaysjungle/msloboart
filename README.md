@@ -18,7 +18,7 @@ Static gallery site for **M. Slobo**: 48 signed Texas wall-art prints in three s
 - [RSS: new prints](https://alwaysjungle.github.io/msloboart/feed.xml)
 
 ## Shops & follow
-[Threadless](https://msloboart.threadless.com?utm_source=site&utm_medium=readme&utm_campaign=github) · [Fine Art America](https://fineartamerica.com/profiles/msloboart?utm_source=site&utm_medium=readme&utm_campaign=github) · [Zazzle](https://www.zazzle.com/store/msloboart?utm_source=site&utm_medium=readme&utm_campaign=github) · [TeePublic](https://www.teepublic.com/user/msloboart?utm_source=site&utm_medium=readme&utm_campaign=github) · Displate (coming soon)
+[Threadless](https://msloboart.threadless.com?utm_source=site&utm_medium=readme&utm_campaign=github) · [Fine Art America](https://fineartamerica.com/profiles/msloboart?utm_source=site&utm_medium=readme&utm_campaign=github) · [Zazzle](https://www.zazzle.com/store/msloboart) · [TeePublic](https://www.teepublic.com/user/msloboart?utm_source=site&utm_medium=readme&utm_campaign=github) · Displate (coming soon)
 
 [MSloboArt Dispatch on Substack](https://msloboart.substack.com?utm_source=site&utm_medium=readme&utm_campaign=github) · [Pinterest](https://www.pinterest.com/msloboart/?utm_source=site&utm_medium=readme&utm_campaign=github)
 
