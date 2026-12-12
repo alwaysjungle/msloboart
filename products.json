@@ -10,7 +10,10 @@
   "wall_visualizer": "https://alwaysjungle.github.io/msloboart/visualizer/",
   "gift_matcher": "https://alwaysjungle.github.io/msloboart/matcher/",
   "collections": "https://alwaysjungle.github.io/msloboart/collections/",
-  "feed": "https://alwaysjungle.github.io/msloboart/feed.xml"
+  "feed": "https://alwaysjungle.github.io/msloboart/feed.xml",
+  "room_color_match": "https://alwaysjungle.github.io/msloboart/room-check/",
+  "free_wallpapers": "https://alwaysjungle.github.io/msloboart/wallpapers/",
+  "palettes": "https://alwaysjungle.github.io/msloboart/assets/palettes.json"
  },
  "prints": [
   {
@@ -143,6 +146,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#404565",
+     "name": "navy",
+     "share": 0.2106
+    },
+    {
+     "hex": "#3a3737",
+     "name": "charcoal",
+     "share": 0.1984
+    },
+    {
+     "hex": "#63605f",
+     "name": "graphite grey",
+     "share": 0.1894
+    },
+    {
+     "hex": "#e9c9b6",
+     "name": "peach",
+     "share": 0.1568
+    }
    ]
   },
   {
@@ -238,6 +263,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#eae8e3",
+     "name": "white",
+     "share": 0.2379
+    },
+    {
+     "hex": "#bed2da",
+     "name": "pale grey",
+     "share": 0.2275
+    },
+    {
+     "hex": "#dbbeaf",
+     "name": "peach",
+     "share": 0.1965
+    },
+    {
+     "hex": "#d5ac76",
+     "name": "ochre",
+     "share": 0.1286
+    }
    ]
   },
   {
@@ -326,6 +373,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#70858c",
+     "name": "slate",
+     "share": 0.3287
+    },
+    {
+     "hex": "#304149",
+     "name": "charcoal blue",
+     "share": 0.2353
+    },
+    {
+     "hex": "#504862",
+     "name": "navy",
+     "share": 0.14
+    },
+    {
+     "hex": "#65686d",
+     "name": "slate",
+     "share": 0.1396
+    }
    ]
   },
   {
@@ -406,6 +475,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#d8d5d4",
+     "name": "light greige",
+     "share": 0.3164
+    },
+    {
+     "hex": "#f3d7c4",
+     "name": "peach",
+     "share": 0.2379
+    },
+    {
+     "hex": "#aeb7c1",
+     "name": "cool grey",
+     "share": 0.2014
+    },
+    {
+     "hex": "#84868c",
+     "name": "cool grey",
+     "share": 0.1097
+    }
    ]
   },
   {
@@ -485,6 +576,28 @@
      "url": "https://www.zazzle.com/store/msloboart",
      "price": null,
      "primary": false
+    }
+   ],
+   "palette": [
+    {
+     "hex": "#ebe0dd",
+     "name": "light greige",
+     "share": 0.496
+    },
+    {
+     "hex": "#d3c9ce",
+     "name": "light greige",
+     "share": 0.262
+    },
+    {
+     "hex": "#9d9490",
+     "name": "stone grey",
+     "share": 0.1275
+    },
+    {
+     "hex": "#696060",
+     "name": "graphite grey",
+     "share": 0.0622
     }
    ]
   },
@@ -574,6 +687,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#f1e6db",
+     "name": "cream",
+     "share": 0.3359
+    },
+    {
+     "hex": "#bfc8c9",
+     "name": "light greige",
+     "share": 0.2195
+    },
+    {
+     "hex": "#bf8367",
+     "name": "terracotta",
+     "share": 0.1144
+    },
+    {
+     "hex": "#8d4d4d",
+     "name": "brick brown",
+     "share": 0.1138
+    }
    ]
   },
   {
@@ -653,6 +788,28 @@
      "url": "https://www.zazzle.com/store/msloboart",
      "price": null,
      "primary": false
+    }
+   ],
+   "palette": [
+    {
+     "hex": "#a7b7b2",
+     "name": "stone grey",
+     "share": 0.2062
+    },
+    {
+     "hex": "#747d7a",
+     "name": "graphite grey",
+     "share": 0.2019
+    },
+    {
+     "hex": "#434f4c",
+     "name": "charcoal",
+     "share": 0.1871
+    },
+    {
+     "hex": "#557a6a",
+     "name": "sage green",
+     "share": 0.1375
     }
    ]
   },
@@ -748,6 +905,28 @@
      "url": "https://www.zazzle.com/store/msloboart",
      "price": null,
      "primary": false
+    }
+   ],
+   "palette": [
+    {
+     "hex": "#586169",
+     "name": "slate",
+     "share": 0.2714
+    },
+    {
+     "hex": "#7e8c86",
+     "name": "stone grey",
+     "share": 0.2081
+    },
+    {
+     "hex": "#323341",
+     "name": "navy",
+     "share": 0.1724
+    },
+    {
+     "hex": "#d29e71",
+     "name": "terracotta",
+     "share": 0.1616
     }
    ]
   },
@@ -881,6 +1060,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#696988",
+     "name": "slate blue",
+     "share": 0.2316
+    },
+    {
+     "hex": "#91847d",
+     "name": "warm taupe",
+     "share": 0.2099
+    },
+    {
+     "hex": "#3b3b5e",
+     "name": "navy",
+     "share": 0.2034
+    },
+    {
+     "hex": "#3d333c",
+     "name": "charcoal blue",
+     "share": 0.1374
+    }
    ]
   },
   {
@@ -968,6 +1169,28 @@
      "url": "https://www.zazzle.com/store/msloboart",
      "price": null,
      "primary": false
+    }
+   ],
+   "palette": [
+    {
+     "hex": "#53454b",
+     "name": "charcoal",
+     "share": 0.2729
+    },
+    {
+     "hex": "#362b31",
+     "name": "charcoal blue",
+     "share": 0.2285
+    },
+    {
+     "hex": "#72544b",
+     "name": "brick brown",
+     "share": 0.1965
+    },
+    {
+     "hex": "#9b7964",
+     "name": "caramel brown",
+     "share": 0.1608
     }
    ]
   },
@@ -1057,6 +1280,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#e4ccb5",
+     "name": "sand",
+     "share": 0.2659
+    },
+    {
+     "hex": "#b4bdbf",
+     "name": "pale grey",
+     "share": 0.2328
+    },
+    {
+     "hex": "#c9a383",
+     "name": "terracotta",
+     "share": 0.1998
+    },
+    {
+     "hex": "#967b67",
+     "name": "caramel brown",
+     "share": 0.1395
+    }
    ]
   },
   {
@@ -1144,6 +1389,28 @@
      "url": "https://www.zazzle.com/store/msloboart",
      "price": null,
      "primary": false
+    }
+   ],
+   "palette": [
+    {
+     "hex": "#bdb8a4",
+     "name": "khaki",
+     "share": 0.192
+    },
+    {
+     "hex": "#e0c595",
+     "name": "sand",
+     "share": 0.1829
+    },
+    {
+     "hex": "#755941",
+     "name": "caramel brown",
+     "share": 0.181
+    },
+    {
+     "hex": "#818593",
+     "name": "cool grey",
+     "share": 0.1792
     }
    ]
   },
@@ -1233,6 +1500,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#ab9376",
+     "name": "tan",
+     "share": 0.2281
+    },
+    {
+     "hex": "#3b3b55",
+     "name": "navy",
+     "share": 0.2184
+    },
+    {
+     "hex": "#c4705c",
+     "name": "brick red",
+     "share": 0.1645
+    },
+    {
+     "hex": "#6d6462",
+     "name": "graphite grey",
+     "share": 0.1375
+    }
    ]
   },
   {
@@ -1321,6 +1610,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#9c775a",
+     "name": "caramel brown",
+     "share": 0.2763
+    },
+    {
+     "hex": "#bd9b78",
+     "name": "terracotta",
+     "share": 0.2194
+    },
+    {
+     "hex": "#dbb484",
+     "name": "ochre",
+     "share": 0.1962
+    },
+    {
+     "hex": "#6e4a3d",
+     "name": "oxblood",
+     "share": 0.1485
+    }
    ]
   },
   {
@@ -1401,6 +1712,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#686057",
+     "name": "taupe brown",
+     "share": 0.1972
+    },
+    {
+     "hex": "#e2c58e",
+     "name": "sand",
+     "share": 0.1957
+    },
+    {
+     "hex": "#3a455b",
+     "name": "navy",
+     "share": 0.1711
+    },
+    {
+     "hex": "#1e233c",
+     "name": "navy",
+     "share": 0.1585
+    }
    ]
   },
   {
@@ -1474,6 +1807,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#534e61",
+     "name": "navy",
+     "share": 0.2594
+    },
+    {
+     "hex": "#c9a88a",
+     "name": "terracotta",
+     "share": 0.1994
+    },
+    {
+     "hex": "#8f877f",
+     "name": "warm taupe",
+     "share": 0.1679
+    },
+    {
+     "hex": "#d27f66",
+     "name": "brick red",
+     "share": 0.1421
+    }
    ]
   },
   {
@@ -1546,6 +1901,28 @@
      "url": "https://www.zazzle.com/store/msloboart",
      "price": null,
      "primary": false
+    }
+   ],
+   "palette": [
+    {
+     "hex": "#171621",
+     "name": "near-black",
+     "share": 0.3155
+    },
+    {
+     "hex": "#2a292f",
+     "name": "near-black",
+     "share": 0.2788
+    },
+    {
+     "hex": "#434751",
+     "name": "charcoal blue",
+     "share": 0.1643
+    },
+    {
+     "hex": "#503f3f",
+     "name": "charcoal",
+     "share": 0.1211
     }
    ]
   },
@@ -1679,6 +2056,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#dd7d4c",
+     "name": "burnt orange",
+     "share": 0.5281
+    },
+    {
+     "hex": "#6b527b",
+     "name": "navy",
+     "share": 0.112
+    },
+    {
+     "hex": "#a5583a",
+     "name": "brick red",
+     "share": 0.1104
+    },
+    {
+     "hex": "#24172a",
+     "name": "navy",
+     "share": 0.1035
+    }
    ]
   },
   {
@@ -1751,6 +2150,28 @@
      "url": "https://www.zazzle.com/store/msloboart",
      "price": null,
      "primary": false
+    }
+   ],
+   "palette": [
+    {
+     "hex": "#faefdb",
+     "name": "sand",
+     "share": 0.3303
+    },
+    {
+     "hex": "#f8e0ac",
+     "name": "sand",
+     "share": 0.267
+    },
+    {
+     "hex": "#cda278",
+     "name": "terracotta",
+     "share": 0.1197
+    },
+    {
+     "hex": "#6f5f55",
+     "name": "caramel brown",
+     "share": 0.1181
     }
    ]
   },
@@ -1832,6 +2253,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#414753",
+     "name": "charcoal blue",
+     "share": 0.2453
+    },
+    {
+     "hex": "#8f7a6e",
+     "name": "caramel brown",
+     "share": 0.1799
+    },
+    {
+     "hex": "#673633",
+     "name": "oxblood",
+     "share": 0.1638
+    },
+    {
+     "hex": "#d8c1aa",
+     "name": "sand",
+     "share": 0.1527
+    }
    ]
   },
   {
@@ -1911,6 +2354,28 @@
      "url": "https://www.zazzle.com/store/msloboart",
      "price": null,
      "primary": false
+    }
+   ],
+   "palette": [
+    {
+     "hex": "#837097",
+     "name": "violet blue",
+     "share": 0.3765
+    },
+    {
+     "hex": "#1b1218",
+     "name": "near-black",
+     "share": 0.2389
+    },
+    {
+     "hex": "#4c4368",
+     "name": "navy",
+     "share": 0.143
+    },
+    {
+     "hex": "#663f23",
+     "name": "chestnut brown",
+     "share": 0.1029
     }
    ]
   },
@@ -1992,6 +2457,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#171321",
+     "name": "navy",
+     "share": 0.3725
+    },
+    {
+     "hex": "#393545",
+     "name": "navy",
+     "share": 0.1942
+    },
+    {
+     "hex": "#6e6672",
+     "name": "slate",
+     "share": 0.1877
+    },
+    {
+     "hex": "#5b3635",
+     "name": "oxblood",
+     "share": 0.1462
+    }
    ]
   },
   {
@@ -2072,6 +2559,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#151325",
+     "name": "navy",
+     "share": 0.4318
+    },
+    {
+     "hex": "#9c9aa5",
+     "name": "cool grey",
+     "share": 0.1762
+    },
+    {
+     "hex": "#403e50",
+     "name": "navy",
+     "share": 0.166
+    },
+    {
+     "hex": "#6b6a78",
+     "name": "slate",
+     "share": 0.1362
+    }
    ]
   },
   {
@@ -2151,6 +2660,28 @@
      "url": "https://www.zazzle.com/store/msloboart",
      "price": null,
      "primary": false
+    }
+   ],
+   "palette": [
+    {
+     "hex": "#292f48",
+     "name": "navy",
+     "share": 0.3227
+    },
+    {
+     "hex": "#545f75",
+     "name": "slate blue",
+     "share": 0.2345
+    },
+    {
+     "hex": "#8b888c",
+     "name": "stone grey",
+     "share": 0.1887
+    },
+    {
+     "hex": "#d29e94",
+     "name": "brick red",
+     "share": 0.1265
     }
    ]
   },
@@ -2247,6 +2778,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#4f545a",
+     "name": "slate",
+     "share": 0.238
+    },
+    {
+     "hex": "#151830",
+     "name": "navy",
+     "share": 0.229
+    },
+    {
+     "hex": "#333647",
+     "name": "navy",
+     "share": 0.2157
+    },
+    {
+     "hex": "#8d8188",
+     "name": "stone grey",
+     "share": 0.1264
+    }
    ]
   },
   {
@@ -2326,6 +2879,28 @@
      "url": "https://www.zazzle.com/store/msloboart",
      "price": null,
      "primary": false
+    }
+   ],
+   "palette": [
+    {
+     "hex": "#403e53",
+     "name": "navy",
+     "share": 0.2849
+    },
+    {
+     "hex": "#211f38",
+     "name": "navy",
+     "share": 0.2157
+    },
+    {
+     "hex": "#606b79",
+     "name": "slate",
+     "share": 0.1653
+    },
+    {
+     "hex": "#f4c8a9",
+     "name": "peach",
+     "share": 0.1335
     }
    ]
   },
@@ -2407,6 +2982,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#1a2137",
+     "name": "navy",
+     "share": 0.2741
+    },
+    {
+     "hex": "#333d51",
+     "name": "navy",
+     "share": 0.2432
+    },
+    {
+     "hex": "#4b4a4c",
+     "name": "charcoal",
+     "share": 0.1555
+    },
+    {
+     "hex": "#76808b",
+     "name": "slate",
+     "share": 0.1478
+    }
    ]
   },
   {
@@ -2487,6 +3084,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#1f1319",
+     "name": "near-black",
+     "share": 0.2875
+    },
+    {
+     "hex": "#885e4a",
+     "name": "caramel brown",
+     "share": 0.1855
+    },
+    {
+     "hex": "#dcb281",
+     "name": "ochre",
+     "share": 0.1716
+    },
+    {
+     "hex": "#574e59",
+     "name": "charcoal blue",
+     "share": 0.154
+    }
    ]
   },
   {
@@ -2559,6 +3178,28 @@
      "url": "https://www.zazzle.com/store/msloboart",
      "price": null,
      "primary": false
+    }
+   ],
+   "palette": [
+    {
+     "hex": "#ced8e1",
+     "name": "pale grey",
+     "share": 0.3309
+    },
+    {
+     "hex": "#b59977",
+     "name": "tan",
+     "share": 0.2053
+    },
+    {
+     "hex": "#e1c294",
+     "name": "sand",
+     "share": 0.1723
+    },
+    {
+     "hex": "#b3b5be",
+     "name": "cool grey",
+     "share": 0.1253
     }
    ]
   },
@@ -2633,6 +3274,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#c5b4bf",
+     "name": "pale grey",
+     "share": 0.2598
+    },
+    {
+     "hex": "#e6c7bf",
+     "name": "salmon pink",
+     "share": 0.1904
+    },
+    {
+     "hex": "#937e98",
+     "name": "violet blue",
+     "share": 0.1679
+    },
+    {
+     "hex": "#9b736c",
+     "name": "brick brown",
+     "share": 0.1676
+    }
    ]
   },
   {
@@ -2705,6 +3368,28 @@
      "url": "https://www.zazzle.com/store/msloboart",
      "price": null,
      "primary": false
+    }
+   ],
+   "palette": [
+    {
+     "hex": "#e9d4d0",
+     "name": "light greige",
+     "share": 0.3074
+    },
+    {
+     "hex": "#b8c1cd",
+     "name": "pale grey",
+     "share": 0.281
+    },
+    {
+     "hex": "#8ca0ad",
+     "name": "slate blue",
+     "share": 0.1368
+    },
+    {
+     "hex": "#68859a",
+     "name": "slate blue",
+     "share": 0.1243
     }
    ]
   },
@@ -2779,6 +3464,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#bb999a",
+     "name": "crimson red",
+     "share": 0.2238
+    },
+    {
+     "hex": "#908c99",
+     "name": "cool grey",
+     "share": 0.2219
+    },
+    {
+     "hex": "#ddb0a1",
+     "name": "salmon pink",
+     "share": 0.1986
+    },
+    {
+     "hex": "#cc9f74",
+     "name": "terracotta",
+     "share": 0.1646
+    }
    ]
   },
   {
@@ -2851,6 +3558,28 @@
      "url": "https://www.zazzle.com/store/msloboart",
      "price": null,
      "primary": false
+    }
+   ],
+   "palette": [
+    {
+     "hex": "#debeaf",
+     "name": "peach",
+     "share": 0.2098
+    },
+    {
+     "hex": "#f1cc91",
+     "name": "sand",
+     "share": 0.1915
+    },
+    {
+     "hex": "#c2d6df",
+     "name": "pale grey",
+     "share": 0.1891
+    },
+    {
+     "hex": "#e8e8e4",
+     "name": "white",
+     "share": 0.169
     }
    ]
   },
@@ -2925,6 +3654,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#dabc9c",
+     "name": "sand",
+     "share": 0.2506
+    },
+    {
+     "hex": "#928770",
+     "name": "tan brown",
+     "share": 0.2119
+    },
+    {
+     "hex": "#62534d",
+     "name": "taupe brown",
+     "share": 0.2002
+    },
+    {
+     "hex": "#637185",
+     "name": "slate blue",
+     "share": 0.1419
+    }
    ]
   },
   {
@@ -2997,6 +3748,28 @@
      "url": "https://www.zazzle.com/store/msloboart",
      "price": null,
      "primary": false
+    }
+   ],
+   "palette": [
+    {
+     "hex": "#e5cdb6",
+     "name": "peach",
+     "share": 0.3021
+    },
+    {
+     "hex": "#77685c",
+     "name": "caramel brown",
+     "share": 0.193
+    },
+    {
+     "hex": "#c29d80",
+     "name": "terracotta",
+     "share": 0.1791
+    },
+    {
+     "hex": "#767e92",
+     "name": "slate blue",
+     "share": 0.1301
     }
    ]
   },
@@ -3071,6 +3844,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#deb9a0",
+     "name": "peach",
+     "share": 0.2927
+    },
+    {
+     "hex": "#8b8073",
+     "name": "taupe brown",
+     "share": 0.206
+    },
+    {
+     "hex": "#a19aac",
+     "name": "violet blue",
+     "share": 0.1718
+    },
+    {
+     "hex": "#4a4b4a",
+     "name": "charcoal",
+     "share": 0.1372
+    }
    ]
   },
   {
@@ -3144,6 +3939,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#798192",
+     "name": "slate blue",
+     "share": 0.265
+    },
+    {
+     "hex": "#4f5b76",
+     "name": "slate blue",
+     "share": 0.2182
+    },
+    {
+     "hex": "#a9a7ac",
+     "name": "cool grey",
+     "share": 0.1751
+    },
+    {
+     "hex": "#626063",
+     "name": "graphite grey",
+     "share": 0.139
+    }
    ]
   },
   {
@@ -3216,6 +4033,28 @@
      "url": "https://www.zazzle.com/store/msloboart",
      "price": null,
      "primary": false
+    }
+   ],
+   "palette": [
+    {
+     "hex": "#eed1b5",
+     "name": "sand",
+     "share": 0.2713
+    },
+    {
+     "hex": "#f1bc91",
+     "name": "peach",
+     "share": 0.2594
+    },
+    {
+     "hex": "#cba786",
+     "name": "terracotta",
+     "share": 0.1615
+    },
+    {
+     "hex": "#c8c8b0",
+     "name": "khaki",
+     "share": 0.146
     }
    ]
   },
@@ -3297,6 +4136,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#c58461",
+     "name": "terracotta",
+     "share": 0.2338
+    },
+    {
+     "hex": "#271727",
+     "name": "plum",
+     "share": 0.1957
+    },
+    {
+     "hex": "#6a655b",
+     "name": "taupe brown",
+     "share": 0.1831
+    },
+    {
+     "hex": "#ac8ea6",
+     "name": "magenta rose",
+     "share": 0.152
+    }
    ]
   },
   {
@@ -3376,6 +4237,28 @@
      "url": "https://www.zazzle.com/store/msloboart",
      "price": null,
      "primary": false
+    }
+   ],
+   "palette": [
+    {
+     "hex": "#8e3f27",
+     "name": "oxblood",
+     "share": 0.2344
+    },
+    {
+     "hex": "#46233b",
+     "name": "plum",
+     "share": 0.2061
+    },
+    {
+     "hex": "#b67736",
+     "name": "burnt orange",
+     "share": 0.1669
+    },
+    {
+     "hex": "#ed5710",
+     "name": "brick red",
+     "share": 0.1547
     }
    ]
   },
@@ -3457,6 +4340,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#272649",
+     "name": "navy",
+     "share": 0.2762
+    },
+    {
+     "hex": "#3a3029",
+     "name": "charcoal",
+     "share": 0.2032
+    },
+    {
+     "hex": "#513e7e",
+     "name": "navy",
+     "share": 0.202
+    },
+    {
+     "hex": "#98723f",
+     "name": "ochre",
+     "share": 0.1188
+    }
    ]
   },
   {
@@ -3536,6 +4441,28 @@
      "url": "https://www.zazzle.com/store/msloboart",
      "price": null,
      "primary": false
+    }
+   ],
+   "palette": [
+    {
+     "hex": "#ed6846",
+     "name": "brick red",
+     "share": 0.246
+    },
+    {
+     "hex": "#176476",
+     "name": "deep teal",
+     "share": 0.2138
+    },
+    {
+     "hex": "#f78b4a",
+     "name": "burnt orange",
+     "share": 0.2049
+    },
+    {
+     "hex": "#0e2746",
+     "name": "navy",
+     "share": 0.1689
     }
    ]
   },
@@ -3617,6 +4544,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#d89351",
+     "name": "burnt orange",
+     "share": 0.3362
+    },
+    {
+     "hex": "#4e3043",
+     "name": "plum",
+     "share": 0.2314
+    },
+    {
+     "hex": "#557677",
+     "name": "teal",
+     "share": 0.1528
+    },
+    {
+     "hex": "#8b6a87",
+     "name": "magenta rose",
+     "share": 0.1042
+    }
    ]
   },
   {
@@ -3696,6 +4645,28 @@
      "url": "https://www.zazzle.com/store/msloboart",
      "price": null,
      "primary": false
+    }
+   ],
+   "palette": [
+    {
+     "hex": "#121523",
+     "name": "navy",
+     "share": 0.2608
+    },
+    {
+     "hex": "#242d36",
+     "name": "near-black",
+     "share": 0.2396
+    },
+    {
+     "hex": "#facea6",
+     "name": "peach",
+     "share": 0.182
+    },
+    {
+     "hex": "#455254",
+     "name": "charcoal blue",
+     "share": 0.1602
     }
    ]
   },
@@ -3777,6 +4748,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#1e1e30",
+     "name": "navy",
+     "share": 0.3836
+    },
+    {
+     "hex": "#44464e",
+     "name": "charcoal blue",
+     "share": 0.2375
+    },
+    {
+     "hex": "#935d5d",
+     "name": "crimson red",
+     "share": 0.1179
+    },
+    {
+     "hex": "#69456b",
+     "name": "plum",
+     "share": 0.1178
+    }
    ]
   },
   {
@@ -3856,6 +4849,28 @@
      "url": "https://www.zazzle.com/store/msloboart",
      "price": null,
      "primary": false
+    }
+   ],
+   "palette": [
+    {
+     "hex": "#5b5a5b",
+     "name": "graphite grey",
+     "share": 0.229
+    },
+    {
+     "hex": "#1f1e33",
+     "name": "navy",
+     "share": 0.2135
+    },
+    {
+     "hex": "#3d3c48",
+     "name": "charcoal blue",
+     "share": 0.1918
+    },
+    {
+     "hex": "#f2c699",
+     "name": "peach",
+     "share": 0.1739
     }
    ]
   },
@@ -3937,6 +4952,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#121a35",
+     "name": "navy",
+     "share": 0.2708
+    },
+    {
+     "hex": "#3b414a",
+     "name": "charcoal blue",
+     "share": 0.2614
+    },
+    {
+     "hex": "#646979",
+     "name": "slate blue",
+     "share": 0.1498
+    },
+    {
+     "hex": "#f2b781",
+     "name": "peach",
+     "share": 0.1465
+    }
    ]
   },
   {
@@ -4017,6 +5054,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#1f223b",
+     "name": "navy",
+     "share": 0.2956
+    },
+    {
+     "hex": "#464b51",
+     "name": "charcoal blue",
+     "share": 0.2831
+    },
+    {
+     "hex": "#f0cda2",
+     "name": "sand",
+     "share": 0.1811
+    },
+    {
+     "hex": "#7a7147",
+     "name": "khaki",
+     "share": 0.1079
+    }
    ]
   },
   {
@@ -4082,6 +5141,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#eec78d",
+     "name": "sand",
+     "share": 0.2533
+    },
+    {
+     "hex": "#ba5c45",
+     "name": "brick red",
+     "share": 0.2154
+    },
+    {
+     "hex": "#463739",
+     "name": "charcoal",
+     "share": 0.1699
+    },
+    {
+     "hex": "#dcac5a",
+     "name": "ochre",
+     "share": 0.1647
+    }
    ]
   },
   {
@@ -4145,6 +5226,28 @@
      "url": "https://www.zazzle.com/store/msloboart",
      "price": null,
      "primary": false
+    }
+   ],
+   "palette": [
+    {
+     "hex": "#e8ce84",
+     "name": "sand",
+     "share": 0.1933
+    },
+    {
+     "hex": "#e4d7bb",
+     "name": "sand",
+     "share": 0.1881
+    },
+    {
+     "hex": "#c2a266",
+     "name": "ochre",
+     "share": 0.1835
+    },
+    {
+     "hex": "#3b3538",
+     "name": "charcoal",
+     "share": 0.1517
     }
    ]
   },
@@ -4211,6 +5314,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#1e203f",
+     "name": "navy",
+     "share": 0.4916
+    },
+    {
+     "hex": "#3a3846",
+     "name": "charcoal blue",
+     "share": 0.2362
+    },
+    {
+     "hex": "#dcb490",
+     "name": "peach",
+     "share": 0.0791
+    },
+    {
+     "hex": "#7c594b",
+     "name": "brick brown",
+     "share": 0.0784
+    }
    ]
   },
   {
@@ -4274,6 +5399,28 @@
      "url": "https://www.zazzle.com/store/msloboart",
      "price": null,
      "primary": false
+    }
+   ],
+   "palette": [
+    {
+     "hex": "#555a82",
+     "name": "steel blue",
+     "share": 0.2302
+    },
+    {
+     "hex": "#33335a",
+     "name": "navy",
+     "share": 0.2116
+    },
+    {
+     "hex": "#dd8e4a",
+     "name": "burnt orange",
+     "share": 0.1755
+    },
+    {
+     "hex": "#b2573f",
+     "name": "brick red",
+     "share": 0.1499
     }
    ]
   },
@@ -4339,6 +5486,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#291e28",
+     "name": "near-black",
+     "share": 0.329
+    },
+    {
+     "hex": "#efdfc9",
+     "name": "sand",
+     "share": 0.2016
+    },
+    {
+     "hex": "#5d423e",
+     "name": "oxblood",
+     "share": 0.1628
+    },
+    {
+     "hex": "#c28b80",
+     "name": "brick red",
+     "share": 0.1297
+    }
    ]
   },
   {
@@ -4402,6 +5571,28 @@
      "url": "https://www.zazzle.com/store/msloboart",
      "price": null,
      "primary": false
+    }
+   ],
+   "palette": [
+    {
+     "hex": "#d49a54",
+     "name": "ochre",
+     "share": 0.2261
+    },
+    {
+     "hex": "#596e81",
+     "name": "slate blue",
+     "share": 0.223
+    },
+    {
+     "hex": "#c66346",
+     "name": "brick red",
+     "share": 0.1753
+    },
+    {
+     "hex": "#ecdecb",
+     "name": "sand",
+     "share": 0.1613
     }
    ]
   },
@@ -4467,6 +5658,28 @@
      "price": null,
      "primary": false
     }
+   ],
+   "palette": [
+    {
+     "hex": "#de7c6f",
+     "name": "brick red",
+     "share": 0.317
+    },
+    {
+     "hex": "#e4a163",
+     "name": "burnt orange",
+     "share": 0.2524
+    },
+    {
+     "hex": "#40434c",
+     "name": "charcoal blue",
+     "share": 0.1952
+    },
+    {
+     "hex": "#7b5c49",
+     "name": "caramel brown",
+     "share": 0.0924
+    }
    ]
   },
   {
@@ -4530,6 +5743,28 @@
      "url": "https://www.zazzle.com/store/msloboart",
      "price": null,
      "primary": false
+    }
+   ],
+   "palette": [
+    {
+     "hex": "#39458e",
+     "name": "navy",
+     "share": 0.3311
+    },
+    {
+     "hex": "#e9e6ee",
+     "name": "white",
+     "share": 0.2919
+    },
+    {
+     "hex": "#26355f",
+     "name": "navy",
+     "share": 0.1215
+    },
+    {
+     "hex": "#6f5a9e",
+     "name": "violet blue",
+     "share": 0.1076
     }
    ]
   }

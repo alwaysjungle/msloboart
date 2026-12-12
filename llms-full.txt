@@ -5,8 +5,10 @@
 Prints are sold and printed to order by third-party shops (Fine Art America, Pixels, Darkroom, Art Heroes, Threadless, TeePublic, ArtPal, Zazzle). Prices listed here are the latest checked on each shop; the shop checkout has the final price, sizes, frames and delivery date. Orientation counts: 46 vertical, 9 horizontal, 1 square.
 
 ## Tools for buyers
-- [Wall Visualizer](https://alwaysjungle.github.io/msloboart/visualizer/): upload a wall photo or pick a room, try any print at real sizes and frames; filter by portrait or landscape. Deep link: https://alwaysjungle.github.io/msloboart/visualizer/?art=<slug>&room=<living|office|bedroom|entry|loft>
+- [Wall Visualizer](https://alwaysjungle.github.io/msloboart/visualizer/): upload a wall photo or pick a room, try any print at real sizes and frames, export a Before / After PNG card; filter by portrait or landscape. Deep link: https://alwaysjungle.github.io/msloboart/visualizer/?art=<slug>&room=<living|office|bedroom|entry|loft>
 - [Gift Matcher](https://alwaysjungle.github.io/msloboart/matcher/): 3 picks (room, mood, wall shape or budget) return the 3 best-matching prints with prices and shop links.
+- [Room Color Match](https://alwaysjungle.github.io/msloboart/room-check/): upload a room photo (analyzed only in the browser, never uploaded) or pick a sample room; k-means color extraction and color-harmony scoring return the 3 best-matching prints with checked prices and a shareable PNG card. Palette data: https://alwaysjungle.github.io/msloboart/assets/palettes.json
+- [Free Wallpapers](https://alwaysjungle.github.io/msloboart/wallpapers/): 24 free wallpapers (1920×1080 desktop and 1080×1920 phone) for 12 prints, each linked to the real canvas.
 - [Machine-readable catalog](https://alwaysjungle.github.io/msloboart/products.json) · [Product feed (RSS + Google Merchant)](https://alwaysjungle.github.io/msloboart/feed.xml) · [Sitemap](https://alwaysjungle.github.io/msloboart/sitemap.xml)
 
 ## Collections and buyer guides
