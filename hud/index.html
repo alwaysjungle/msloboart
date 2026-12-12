@@ -58,12 +58,14 @@ td a{color:var(--txt);text-decoration:none}td a:hover{color:var(--grn)}
  </section>
  <div id="err" class="mono"></div>
 </main>
-<div class="foot">Every number is fetched live from GoatCounter's public counter API. A real 0 means nobody has hit that path yet. This page loads no tracker and never counts itself. <span class="mono" id="upd"></span></div>
+<div class="foot">Every number is fetched live from GoatCounter's public counter API. A real 0 means nobody has hit that path yet (GoatCounter answers HTTP 404 for a never-seen path, which the browser console lists as a failed request). This page loads no tracker and never counts itself. <span class="mono" id="upd"></span></div>
 <script>
 (function(){
 'use strict';
 var GC='https://msloboart.goatcounter.com/counter/';
 var BASE='/msloboart/';
+/* site launch date: GoatCounter serves fresh (uncached) counts when a start date is given; all-time queries lag up to 4h */
+var SINCE='2026-12-01';
 var PAGES=[
  ['Home',BASE,'https://alwaysjungle.github.io/msloboart/'],
  ['Wall Visualizer',BASE+'visualizer/','https://alwaysjungle.github.io/msloboart/visualizer/'],
@@ -97,14 +99,14 @@ function fmt(n){return n.toLocaleString('en-US')}
 var errors=0;
 function counter(path){
  /* 404 = GoatCounter has never recorded this path -> real 0 */
- return fetch(GC+encodeURIComponent(path)+'.json?t='+Date.now(),{cache:'no-store',mode:'cors'}).then(function(r){
+ return fetch(GC+encodeURIComponent(path)+'.json?start='+SINCE+'&t='+Date.now(),{cache:'no-store',mode:'cors'}).then(function(r){
   if(r.status===404) return {count:0,unique:0};
   if(!r.ok) throw new Error('HTTP '+r.status);
   return r.json().then(function(j){return {count:num(j.count),unique:num(j.count_unique)}});
  }).catch(function(e){errors++;return {count:0,unique:0,err:String(e.message||e)}});
 }
-function outCount(key){ /* GoatCounter may store event paths with or without the leading slash */
- return Promise.all([counter('out/'+key),counter('/out/'+key)]).then(function(a){return a[0].count+a[1].count});
+function outCount(key){ /* GoatCounter stores event paths without the leading slash */
+ return counter('out/'+key).then(function(a){return a.count});
 }
 var shopKeys=[];SHOPS.forEach(function(s){s.k.forEach(function(k){shopKeys.push(k)})});
 function renderCards(clicks){
