@@ -13,7 +13,7 @@ var ROOMS=[
  {id:'entry',name:'Entryway',hang:42,draw:drawEntry},
  {id:'loft',name:'Industrial loft',hang:42,draw:drawLoft}
 ];
-var st={room:'living',upload:null,uploadName:'',uploadWallFt:10,mode:1,size:1,frame:'black',light:70,pieces:[],sel:0,shopFilter:'all',q:'',series:'all'};
+var st={room:'living',upload:null,uploadName:'',uploadWallFt:10,mode:1,size:1,frame:'canvas',light:70,pieces:[],sel:0,shopFilter:'all',q:'',series:'all'};
 var cv=$('#vz-canvas'),ctx=cv.getContext('2d'),IMG={},drag=null;
 
 /* ---------- images ---------- */
