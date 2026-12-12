@@ -1,0 +1,4537 @@
+{
+ "name": "MSloboArt",
+ "artist": "M. Slobo (Michael Slobodzian)",
+ "url": "https://alwaysjungle.github.io/msloboart/",
+ "generated": "2026-12-11",
+ "count": 56,
+ "about": "Signed fine art prints by Texas artist M. Slobo: Prairie Fables, Oil and Industry, Word Posters and Art de Vivre. Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+ "price_note": "Prices are the latest the gallery checked on each shop; each shop prints to order and its checkout shows the final price, sizes, frames and delivery date.",
+ "tools": {
+  "wall_visualizer": "https://alwaysjungle.github.io/msloboart/visualizer/",
+  "gift_matcher": "https://alwaysjungle.github.io/msloboart/matcher/",
+  "collections": "https://alwaysjungle.github.io/msloboart/collections/",
+  "feed": "https://alwaysjungle.github.io/msloboart/feed.xml"
+ },
+ "prints": [
+  {
+   "id": "msloboart-lone-oak-at-dusk",
+   "slug": "lone-oak-at-dusk",
+   "title": "Lone Oak at Dusk",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Prairie Fables",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/prairie-fables/",
+   "set": null,
+   "description": "A lone live oak spreads its arms over a sea of bluebonnets as the first star appears in a peach-and-indigo dusk sky. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "live oak",
+    "bluebonnet art",
+    "texas hill country",
+    "oak tree print",
+    "dusk landscape",
+    "texas wall art",
+    "watercolor print",
+    "storybook art",
+    "gift for her",
+    "signed art print",
+    "fine art print",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/lone-oak-at-dusk/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/lone-oak-at-dusk.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/lone-oak-at-dusk.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=lone-oak-at-dusk",
+   "lowest_checked_usd_price": {
+    "amount": 10.0,
+    "shop": "TeePublic",
+    "label": "$10",
+    "url": "https://www.teepublic.com/poster-and-art/103458571-lone-oak-at-dusk?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Pixels",
+     "label": "from $58",
+     "amount": 58.0,
+     "currency": "USD",
+     "starting_price": true,
+     "url": "https://msloboart.pixels.com/featured/lone-oak-at-dusk-live-oak-texas-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    },
+    {
+     "shop": "Art Heroes",
+     "label": "€181",
+     "amount": 181.0,
+     "currency": "EUR",
+     "starting_price": false,
+     "url": "https://www.artheroes.com/en/shopartwork/Lone-Oak-at-Dusk-Atmospheric-Texas-Landscape/2051342?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    },
+    {
+     "shop": "Darkroom",
+     "label": "$55",
+     "amount": 55.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://msloboart.darkroom.com/products/1955323?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    },
+    {
+     "shop": "TeePublic",
+     "label": "$10",
+     "amount": 10.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://www.teepublic.com/poster-and-art/103458571-lone-oak-at-dusk?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "this print on canvas, metal, framed",
+     "url": "https://fineartamerica.com/featured/lone-oak-at-dusk-live-oak-texas-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Pixels",
+     "what": "this print, sizes and frames",
+     "url": "https://msloboart.pixels.com/featured/lone-oak-at-dusk-live-oak-texas-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "from $58",
+     "primary": false
+    },
+    {
+     "shop": "Art Heroes",
+     "what": "canvas, poster & more (ships in the EU)",
+     "url": "https://www.artheroes.com/en/shopartwork/Lone-Oak-at-Dusk-Atmospheric-Texas-Landscape/2051342?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "€181",
+     "primary": false
+    },
+    {
+     "shop": "Darkroom",
+     "what": "fine-art prints",
+     "url": "https://msloboart.darkroom.com/products/1955323?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$55",
+     "primary": false
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "TeePublic",
+     "what": "art print",
+     "url": "https://www.teepublic.com/poster-and-art/103458571-lone-oak-at-dusk?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$10",
+     "primary": false
+    },
+    {
+     "shop": "ArtPal",
+     "what": "prints",
+     "url": "https://www.artpal.com/msloboart?i=380828-3&utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-wild-horses-run",
+   "slug": "wild-horses-run",
+   "title": "Wild Horses Run",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Prairie Fables",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/prairie-fables/",
+   "set": null,
+   "description": "Palomino, white, grey and red horses gallop across a pastel prairie beneath a soaring hawk and a single white star. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "wild horses",
+    "horse wall art",
+    "western decor",
+    "mustang print",
+    "prairie art",
+    "texas wall art",
+    "watercolor print",
+    "storybook art",
+    "gift for her",
+    "signed art print",
+    "fine art print",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/wild-horses-run/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/wild-horses-run.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/wild-horses-run.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=wild-horses-run",
+   "lowest_checked_usd_price": {
+    "amount": 10.0,
+    "shop": "TeePublic",
+    "label": "$10",
+    "url": "https://www.teepublic.com/poster-and-art/103458679-wild-horses-run?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Pixels",
+     "label": "from $58",
+     "amount": 58.0,
+     "currency": "USD",
+     "starting_price": true,
+     "url": "https://msloboart.pixels.com/featured/wild-horses-run-wild-horses-texas-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    },
+    {
+     "shop": "TeePublic",
+     "label": "$10",
+     "amount": 10.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://www.teepublic.com/poster-and-art/103458679-wild-horses-run?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "this print on canvas, metal, framed",
+     "url": "https://fineartamerica.com/featured/wild-horses-run-wild-horses-texas-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Pixels",
+     "what": "this print, sizes and frames",
+     "url": "https://msloboart.pixels.com/featured/wild-horses-run-wild-horses-texas-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "from $58",
+     "primary": false
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "TeePublic",
+     "what": "art print",
+     "url": "https://www.teepublic.com/poster-and-art/103458679-wild-horses-run?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$10",
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-bat-flight-at-dusk",
+   "slug": "bat-flight-at-dusk",
+   "title": "Bat Flight at Dusk",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Prairie Fables",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/prairie-fables/",
+   "set": null,
+   "description": "A ribbon of bats spirals out of a limestone cave into a teal twilight sky under a crescent moon - a Texas summer evening in an ink-and-watercolor style. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "bat flight",
+    "bat art",
+    "cave painting",
+    "crescent moon",
+    "twilight art",
+    "texas wall art",
+    "watercolor print",
+    "storybook art",
+    "gift for her",
+    "signed art print",
+    "fine art print",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/bat-flight-at-dusk/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/bat-flight-at-dusk.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/bat-flight-at-dusk.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=bat-flight-at-dusk",
+   "lowest_checked_usd_price": {
+    "amount": 10.0,
+    "shop": "TeePublic",
+    "label": "$10",
+    "url": "https://www.teepublic.com/poster-and-art/103469475-bat-flight-at-dusk?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Threadless",
+     "label": "$23",
+     "amount": 23.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://msloboart.threadless.com/designs/bat-flight-at-dusk?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    },
+    {
+     "shop": "TeePublic",
+     "label": "$10",
+     "amount": 10.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://www.teepublic.com/poster-and-art/103469475-bat-flight-at-dusk?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "fine art print",
+     "url": "https://msloboart.threadless.com/designs/bat-flight-at-dusk?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$23",
+     "primary": false
+    },
+    {
+     "shop": "TeePublic",
+     "what": "art print",
+     "url": "https://www.teepublic.com/poster-and-art/103469475-bat-flight-at-dusk?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$10",
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-great-blue-heron",
+   "slug": "great-blue-heron",
+   "title": "Great Blue Heron",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Prairie Fables",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/prairie-fables/",
+   "set": null,
+   "description": "A great blue heron stands perfectly still in a glassy coastal marsh at sunrise, its reflection mirrored below. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "blue heron",
+    "heron print",
+    "coastal bird art",
+    "marsh painting",
+    "bird wall art",
+    "texas wall art",
+    "watercolor print",
+    "storybook art",
+    "gift for her",
+    "signed art print",
+    "fine art print",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/great-blue-heron/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/great-blue-heron.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/great-blue-heron.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=great-blue-heron",
+   "lowest_checked_usd_price": {
+    "amount": 10.0,
+    "shop": "TeePublic",
+    "label": "$10",
+    "url": "https://www.teepublic.com/poster-and-art/103469485-great-blue-heron?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "TeePublic",
+     "label": "$10",
+     "amount": 10.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://www.teepublic.com/poster-and-art/103469485-great-blue-heron?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "TeePublic",
+     "what": "art print",
+     "url": "https://www.teepublic.com/poster-and-art/103469485-great-blue-heron?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$10",
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-mockingbird-song",
+   "slug": "mockingbird-song",
+   "title": "Mockingbird Song",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Prairie Fables",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/prairie-fables/",
+   "set": null,
+   "description": "A Texas mockingbird sings from a flowering mountain laurel branch heavy with purple blooms. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "mockingbird",
+    "songbird art",
+    "mountain laurel",
+    "bird print",
+    "floral bird art",
+    "texas wall art",
+    "watercolor print",
+    "storybook art",
+    "gift for her",
+    "signed art print",
+    "fine art print",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/mockingbird-song/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/mockingbird-song.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/mockingbird-song.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=mockingbird-song",
+   "lowest_checked_usd_price": {
+    "amount": 10.0,
+    "shop": "TeePublic",
+    "label": "$10",
+    "url": "https://www.teepublic.com/poster-and-art/103469498-mockingbird-song?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "TeePublic",
+     "label": "$10",
+     "amount": 10.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://www.teepublic.com/poster-and-art/103469498-mockingbird-song?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "TeePublic",
+     "what": "art print",
+     "url": "https://www.teepublic.com/poster-and-art/103469498-mockingbird-song?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$10",
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-monarch-migration",
+   "slug": "monarch-migration",
+   "title": "Monarch Migration",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Prairie Fables",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/prairie-fables/",
+   "set": null,
+   "description": "Monarch butterflies pour across a field of Indian paintbrush and bluebonnets on their great migration south. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "monarch butterfly",
+    "butterfly art",
+    "wildflower print",
+    "bluebonnets",
+    "paintbrush flower",
+    "texas wall art",
+    "watercolor print",
+    "storybook art",
+    "gift for her",
+    "signed art print",
+    "fine art print",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/monarch-migration/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/monarch-migration.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/monarch-migration.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=monarch-migration",
+   "lowest_checked_usd_price": {
+    "amount": 10.0,
+    "shop": "TeePublic",
+    "label": "$10",
+    "url": "https://www.teepublic.com/poster-and-art/103469505-monarch-migration?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Threadless",
+     "label": "$23",
+     "amount": 23.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://msloboart.threadless.com/designs/monarch-migration?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    },
+    {
+     "shop": "TeePublic",
+     "label": "$10",
+     "amount": 10.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://www.teepublic.com/poster-and-art/103469505-monarch-migration?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "fine art print",
+     "url": "https://msloboart.threadless.com/designs/monarch-migration?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$23",
+     "primary": false
+    },
+    {
+     "shop": "TeePublic",
+     "what": "art print",
+     "url": "https://www.teepublic.com/poster-and-art/103469505-monarch-migration?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$10",
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-cypress-creek",
+   "slug": "cypress-creek",
+   "title": "Cypress Creek",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Prairie Fables",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/prairie-fables/",
+   "set": null,
+   "description": "A kingfisher watches a clear spring-fed creek wind beneath ancient bald cypress trees. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "cypress trees",
+    "creek painting",
+    "kingfisher art",
+    "river landscape",
+    "hill country art",
+    "texas wall art",
+    "watercolor print",
+    "storybook art",
+    "gift for her",
+    "signed art print",
+    "fine art print",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/cypress-creek/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/cypress-creek.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/cypress-creek.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=cypress-creek",
+   "lowest_checked_usd_price": {
+    "amount": 10.0,
+    "shop": "TeePublic",
+    "label": "$10",
+    "url": "https://www.teepublic.com/poster-and-art/103469509-cypress-creek?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "TeePublic",
+     "label": "$10",
+     "amount": 10.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://www.teepublic.com/poster-and-art/103469509-cypress-creek?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "TeePublic",
+     "what": "art print",
+     "url": "https://www.teepublic.com/poster-and-art/103469509-cypress-creek?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$10",
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-prairie-storm",
+   "slug": "prairie-storm",
+   "title": "Prairie Storm",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Prairie Fables",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/prairie-fables/",
+   "set": null,
+   "description": "A towering supercell rolls over the plains as a tiny windmill braces below - the drama of a prairie storm in a soft watercolor style. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "storm painting",
+    "supercell art",
+    "tornado alley",
+    "plains landscape",
+    "windmill art",
+    "texas wall art",
+    "watercolor print",
+    "storybook art",
+    "gift for her",
+    "signed art print",
+    "fine art print",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/prairie-storm/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/prairie-storm.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/prairie-storm.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=prairie-storm",
+   "lowest_checked_usd_price": {
+    "amount": 10.0,
+    "shop": "TeePublic",
+    "label": "$10",
+    "url": "https://www.teepublic.com/poster-and-art/103469518-prairie-storm?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Pixels",
+     "label": "from $58",
+     "amount": 58.0,
+     "currency": "USD",
+     "starting_price": true,
+     "url": "https://msloboart.pixels.com/featured/prairie-storm-storm-painting-texas-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    },
+    {
+     "shop": "TeePublic",
+     "label": "$10",
+     "amount": 10.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://www.teepublic.com/poster-and-art/103469518-prairie-storm?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/featured/prairie-storm-storm-painting-texas-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Pixels",
+     "what": "this print, sizes and frames",
+     "url": "https://msloboart.pixels.com/featured/prairie-storm-storm-painting-texas-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "from $58",
+     "primary": false
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "TeePublic",
+     "what": "art print",
+     "url": "https://www.teepublic.com/poster-and-art/103469518-prairie-storm?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$10",
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-longhorn-thunder",
+   "slug": "longhorn-thunder",
+   "title": "Longhorn Thunder",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Prairie Fables",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/prairie-fables/",
+   "set": null,
+   "description": "A crimson longhorn charges through bluebonnets and prickly pear while pumpjacks and a windmill stand against a stormy sky. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "longhorn art",
+    "texas longhorn",
+    "bull wall art",
+    "cowboy decor",
+    "ranch art",
+    "texas wall art",
+    "watercolor print",
+    "storybook art",
+    "gift for her",
+    "signed art print",
+    "fine art print",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/longhorn-thunder/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/longhorn-thunder.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/longhorn-thunder.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=longhorn-thunder",
+   "lowest_checked_usd_price": {
+    "amount": 10.0,
+    "shop": "TeePublic",
+    "label": "$10",
+    "url": "https://www.teepublic.com/poster-and-art/103458725-longhorn-thunder?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Pixels",
+     "label": "from $58",
+     "amount": 58.0,
+     "currency": "USD",
+     "starting_price": true,
+     "url": "https://msloboart.pixels.com/featured/longhorn-thunder-longhorn-texas-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    },
+    {
+     "shop": "Art Heroes",
+     "label": "€181",
+     "amount": 181.0,
+     "currency": "EUR",
+     "starting_price": false,
+     "url": "https://www.artheroes.com/en/shopartwork/Longhorn-Thunder-Contemporary-Texas-Western-Art/2051341?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    },
+    {
+     "shop": "Darkroom",
+     "label": "$55",
+     "amount": 55.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://msloboart.darkroom.com/products/1955322?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    },
+    {
+     "shop": "TeePublic",
+     "label": "$10",
+     "amount": 10.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://www.teepublic.com/poster-and-art/103458725-longhorn-thunder?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "this print on canvas, metal, framed",
+     "url": "https://fineartamerica.com/featured/longhorn-thunder-longhorn-texas-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Pixels",
+     "what": "this print, sizes and frames",
+     "url": "https://msloboart.pixels.com/featured/longhorn-thunder-longhorn-texas-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "from $58",
+     "primary": false
+    },
+    {
+     "shop": "Art Heroes",
+     "what": "canvas, poster & more (ships in the EU)",
+     "url": "https://www.artheroes.com/en/shopartwork/Longhorn-Thunder-Contemporary-Texas-Western-Art/2051341?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "€181",
+     "primary": false
+    },
+    {
+     "shop": "Darkroom",
+     "what": "fine-art prints",
+     "url": "https://msloboart.darkroom.com/products/1955322?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$55",
+     "primary": false
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "TeePublic",
+     "what": "art print",
+     "url": "https://www.teepublic.com/poster-and-art/103458725-longhorn-thunder?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$10",
+     "primary": false
+    },
+    {
+     "shop": "ArtPal",
+     "what": "prints",
+     "url": "https://www.artpal.com/msloboart?i=380828-2&utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-the-lantern-mouse",
+   "slug": "the-lantern-mouse",
+   "title": "The Lantern Mouse",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Prairie Fables",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/prairie-fables/",
+   "set": null,
+   "description": "A brave little mouse holds up a lantern in an old railroad tunnel while a rattlesnake coils in the glow - a storybook moment of courage. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "mouse art",
+    "storybook print",
+    "lantern art",
+    "kids room art",
+    "whimsical animal",
+    "texas wall art",
+    "watercolor print",
+    "storybook art",
+    "gift for her",
+    "signed art print",
+    "fine art print",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/the-lantern-mouse/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/the-lantern-mouse.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/the-lantern-mouse.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=the-lantern-mouse",
+   "lowest_checked_usd_price": {
+    "amount": 10.0,
+    "shop": "TeePublic",
+    "label": "$10",
+    "url": "https://www.teepublic.com/poster-and-art/103469523-the-lantern-mouse?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Threadless",
+     "label": "$23",
+     "amount": 23.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://msloboart.threadless.com/designs/the-lantern-mouse?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    },
+    {
+     "shop": "TeePublic",
+     "label": "$10",
+     "amount": 10.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://www.teepublic.com/poster-and-art/103469523-the-lantern-mouse?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "fine art print",
+     "url": "https://msloboart.threadless.com/designs/the-lantern-mouse?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$23",
+     "primary": false
+    },
+    {
+     "shop": "TeePublic",
+     "what": "art print",
+     "url": "https://www.teepublic.com/poster-and-art/103469523-the-lantern-mouse?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$10",
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-prairie-dog-lookout",
+   "slug": "prairie-dog-lookout",
+   "title": "Prairie Dog Lookout",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Prairie Fables",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/prairie-fables/",
+   "set": null,
+   "description": "A prairie dog sheriff in a hat and bandana keeps watch from the top of his mound while his little town peeks out below. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "prairie dog",
+    "whimsical western",
+    "kids room decor",
+    "cowboy animal",
+    "storybook art",
+    "texas wall art",
+    "watercolor print",
+    "storybook art",
+    "gift for her",
+    "signed art print",
+    "fine art print",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/prairie-dog-lookout/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/prairie-dog-lookout.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/prairie-dog-lookout.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=prairie-dog-lookout",
+   "lowest_checked_usd_price": {
+    "amount": 10.0,
+    "shop": "TeePublic",
+    "label": "$10",
+    "url": "https://www.teepublic.com/poster-and-art/103469527-prairie-dog-lookout?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Threadless",
+     "label": "$23",
+     "amount": 23.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://msloboart.threadless.com/designs/prairie-dog-lookout?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    },
+    {
+     "shop": "TeePublic",
+     "label": "$10",
+     "amount": 10.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://www.teepublic.com/poster-and-art/103469527-prairie-dog-lookout?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "fine art print",
+     "url": "https://msloboart.threadless.com/designs/prairie-dog-lookout?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$23",
+     "primary": false
+    },
+    {
+     "shop": "TeePublic",
+     "what": "art print",
+     "url": "https://www.teepublic.com/poster-and-art/103469527-prairie-dog-lookout?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$10",
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-sunflower-rodeo",
+   "slug": "sunflower-rodeo",
+   "title": "Sunflower Rodeo",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Prairie Fables",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/prairie-fables/",
+   "set": null,
+   "description": "A cowboy grasshopper rides the top of a giant sunflower while a fuzzy bee drifts by - a tiny prairie rodeo. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "sunflower art",
+    "bee art",
+    "grasshopper",
+    "whimsical insect",
+    "garden wall art",
+    "texas wall art",
+    "watercolor print",
+    "storybook art",
+    "gift for her",
+    "signed art print",
+    "fine art print",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/sunflower-rodeo/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/sunflower-rodeo.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/sunflower-rodeo.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=sunflower-rodeo",
+   "lowest_checked_usd_price": {
+    "amount": 10.0,
+    "shop": "TeePublic",
+    "label": "$10",
+    "url": "https://www.teepublic.com/poster-and-art/103469528-sunflower-rodeo?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Threadless",
+     "label": "$23",
+     "amount": 23.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://msloboart.threadless.com/designs/sunflower-rodeo?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    },
+    {
+     "shop": "TeePublic",
+     "label": "$10",
+     "amount": 10.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://www.teepublic.com/poster-and-art/103469528-sunflower-rodeo?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "fine art print",
+     "url": "https://msloboart.threadless.com/designs/sunflower-rodeo?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$23",
+     "primary": false
+    },
+    {
+     "shop": "TeePublic",
+     "what": "art print",
+     "url": "https://www.teepublic.com/poster-and-art/103469528-sunflower-rodeo?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$10",
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-the-wandering-mole",
+   "slug": "the-wandering-mole",
+   "title": "The Wandering Mole",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Prairie Fables",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/prairie-fables/",
+   "set": null,
+   "description": "A gentleman mole in a bowler hat tunnels through layered prairie earth beneath swaying grasses. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "mole art",
+    "whimsical animal",
+    "storybook print",
+    "underground art",
+    "kids decor",
+    "texas wall art",
+    "watercolor print",
+    "storybook art",
+    "gift for her",
+    "signed art print",
+    "fine art print",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/the-wandering-mole/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/the-wandering-mole.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/the-wandering-mole.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=the-wandering-mole",
+   "lowest_checked_usd_price": {
+    "amount": 10.0,
+    "shop": "TeePublic",
+    "label": "$10",
+    "url": "https://www.teepublic.com/poster-and-art/103469530-the-wandering-mole?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Threadless",
+     "label": "$23",
+     "amount": 23.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://msloboart.threadless.com/designs/the-wandering-mole?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    },
+    {
+     "shop": "TeePublic",
+     "label": "$10",
+     "amount": 10.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://www.teepublic.com/poster-and-art/103469530-the-wandering-mole?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "fine art print",
+     "url": "https://msloboart.threadless.com/designs/the-wandering-mole?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$23",
+     "primary": false
+    },
+    {
+     "shop": "TeePublic",
+     "what": "art print",
+     "url": "https://www.teepublic.com/poster-and-art/103469530-the-wandering-mole?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$10",
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-horned-toad-standoff",
+   "slug": "horned-toad-standoff",
+   "title": "Horned Toad Standoff",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Prairie Fables",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/prairie-fables/",
+   "set": null,
+   "description": "A horned lizard faces off with a cowboy ant in the desert sand - the smallest showdown in Texas. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "horned lizard",
+    "horny toad",
+    "ant art",
+    "whimsical western",
+    "desert animal art",
+    "texas wall art",
+    "watercolor print",
+    "storybook art",
+    "gift for her",
+    "signed art print",
+    "fine art print",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/horned-toad-standoff/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/horned-toad-standoff.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/horned-toad-standoff.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=horned-toad-standoff",
+   "lowest_checked_usd_price": {
+    "amount": 10.0,
+    "shop": "TeePublic",
+    "label": "$10",
+    "url": "https://www.teepublic.com/poster-and-art/103469533-horned-toad-standoff?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Threadless",
+     "label": "$23",
+     "amount": 23.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://msloboart.threadless.com/designs/horned-toad-standoff?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    },
+    {
+     "shop": "TeePublic",
+     "label": "$10",
+     "amount": 10.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://www.teepublic.com/poster-and-art/103469533-horned-toad-standoff?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "fine art print",
+     "url": "https://msloboart.threadless.com/designs/horned-toad-standoff?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$23",
+     "primary": false
+    },
+    {
+     "shop": "TeePublic",
+     "what": "art print",
+     "url": "https://www.teepublic.com/poster-and-art/103469533-horned-toad-standoff?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$10",
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-owl-moon",
+   "slug": "owl-moon",
+   "title": "Owl Moon",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Prairie Fables",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/prairie-fables/",
+   "set": null,
+   "description": "A great owl sweeps across a giant full moon as a field mouse looks up from the tall grass. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "owl moon",
+    "owl art",
+    "full moon print",
+    "night bird art",
+    "mouse art",
+    "texas wall art",
+    "watercolor print",
+    "storybook art",
+    "gift for her",
+    "signed art print",
+    "fine art print",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/owl-moon/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/owl-moon.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/owl-moon.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1349,
+   "aspect_ratio": 0.7413,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=owl-moon",
+   "lowest_checked_usd_price": {
+    "amount": 58.0,
+    "shop": "Pixels",
+    "label": "from $58",
+    "url": "https://msloboart.pixels.com/featured/owl-moon-owl-moon-texas-wall-art-by-m-slobo-owl-moon.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Pixels",
+     "label": "from $58",
+     "amount": 58.0,
+     "currency": "USD",
+     "starting_price": true,
+     "url": "https://msloboart.pixels.com/featured/owl-moon-owl-moon-texas-wall-art-by-m-slobo-owl-moon.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/featured/owl-moon-owl-moon-texas-wall-art-by-m-slobo-owl-moon.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Pixels",
+     "what": "this print, sizes and frames",
+     "url": "https://msloboart.pixels.com/featured/owl-moon-owl-moon-texas-wall-art-by-m-slobo-owl-moon.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "from $58",
+     "primary": false
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-the-wandering-mole-ii",
+   "slug": "the-wandering-mole-ii",
+   "title": "The Wandering Mole II",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Prairie Fables",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/prairie-fables/",
+   "set": null,
+   "description": "A companion to The Wandering Mole: the bowler-hatted mole continues his journey through the prairie layers. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "mole art",
+    "whimsical animal",
+    "storybook print",
+    "underground art",
+    "kids decor",
+    "texas wall art",
+    "watercolor print",
+    "storybook art",
+    "gift for her",
+    "signed art print",
+    "fine art print",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/the-wandering-mole-ii/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/the-wandering-mole-ii.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/the-wandering-mole-ii.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=the-wandering-mole-ii",
+   "lowest_checked_usd_price": {
+    "amount": 23.0,
+    "shop": "Threadless",
+    "label": "$23",
+    "url": "https://msloboart.threadless.com/designs/the-wandering-mole-ii?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Threadless",
+     "label": "$23",
+     "amount": 23.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://msloboart.threadless.com/designs/the-wandering-mole-ii?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "fine art print",
+     "url": "https://msloboart.threadless.com/designs/the-wandering-mole-ii?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$23",
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-into-the-pines",
+   "slug": "into-the-pines",
+   "title": "Into the Pines",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Prairie Fables",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/prairie-fables/",
+   "set": null,
+   "description": "A small deer stands in a shaft of light deep in a dark pine forest - quiet, mysterious and hopeful. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "pine forest",
+    "deer art",
+    "woodland print",
+    "forest light",
+    "cabin decor",
+    "texas wall art",
+    "watercolor print",
+    "storybook art",
+    "gift for her",
+    "signed art print",
+    "fine art print",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/into-the-pines/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/into-the-pines.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/into-the-pines.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=into-the-pines",
+   "lowest_checked_usd_price": {
+    "amount": 23.0,
+    "shop": "Threadless",
+    "label": "$23",
+    "url": "https://msloboart.threadless.com/designs/into-the-pines?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Threadless",
+     "label": "$23",
+     "amount": 23.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://msloboart.threadless.com/designs/into-the-pines?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "fine art print",
+     "url": "https://msloboart.threadless.com/designs/into-the-pines?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$23",
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-pumpjack-strata",
+   "slug": "pumpjack-strata",
+   "title": "Pumpjack Strata",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Oil and Industry",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/oil-and-industry/",
+   "set": null,
+   "description": "A navy pumpjack draws from bold layered earth strata under a burnt-orange sky, finished with painterly gouache-style drips. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "pumpjack art",
+    "oil field art",
+    "oil and gas decor",
+    "texas oil",
+    "mid century poster",
+    "oilfield decor",
+    "texas wall art",
+    "gift for dad",
+    "man cave art",
+    "signed art print",
+    "screen print style",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/pumpjack-strata/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/pumpjack-strata.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/pumpjack-strata.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1358,
+   "aspect_ratio": 0.7364,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=pumpjack-strata",
+   "lowest_checked_usd_price": {
+    "amount": 10.0,
+    "shop": "TeePublic",
+    "label": "$10",
+    "url": "https://www.teepublic.com/poster-and-art/103458765-pumpjack-strata?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Pixels",
+     "label": "from $58",
+     "amount": 58.0,
+     "currency": "USD",
+     "starting_price": true,
+     "url": "https://msloboart.pixels.com/featured/pumpjack-strata-pumpjack-oil-field-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    },
+    {
+     "shop": "Art Heroes",
+     "label": "€181",
+     "amount": 181.0,
+     "currency": "EUR",
+     "starting_price": false,
+     "url": "https://www.artheroes.com/en/shopartwork/Pumpjack-Strata-Modern-Industrial-Oilfield-Art/2051340?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    },
+    {
+     "shop": "Darkroom",
+     "label": "$55",
+     "amount": 55.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://msloboart.darkroom.com/products/1955321?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    },
+    {
+     "shop": "TeePublic",
+     "label": "$10",
+     "amount": 10.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://www.teepublic.com/poster-and-art/103458765-pumpjack-strata?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "this print on canvas, metal, framed",
+     "url": "https://fineartamerica.com/featured/pumpjack-strata-pumpjack-oil-field-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Pixels",
+     "what": "this print, sizes and frames",
+     "url": "https://msloboart.pixels.com/featured/pumpjack-strata-pumpjack-oil-field-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "from $58",
+     "primary": false
+    },
+    {
+     "shop": "Art Heroes",
+     "what": "canvas, poster & more (ships in the EU)",
+     "url": "https://www.artheroes.com/en/shopartwork/Pumpjack-Strata-Modern-Industrial-Oilfield-Art/2051340?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "€181",
+     "primary": false
+    },
+    {
+     "shop": "Darkroom",
+     "what": "fine-art prints",
+     "url": "https://msloboart.darkroom.com/products/1955321?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$55",
+     "primary": false
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "TeePublic",
+     "what": "art print",
+     "url": "https://www.teepublic.com/poster-and-art/103458765-pumpjack-strata?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$10",
+     "primary": false
+    },
+    {
+     "shop": "ArtPal",
+     "what": "prints",
+     "url": "https://www.artpal.com/msloboart?i=380828-1&utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-the-gusher",
+   "slug": "the-gusher",
+   "title": "The Gusher",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Oil and Industry",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/oil-and-industry/",
+   "set": null,
+   "description": "A black oil gusher erupts from a wooden derrick in a spray of ink over a cream sky - the moment that made Texas. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "oil gusher",
+    "spindletop",
+    "oil derrick",
+    "texas history",
+    "oilfield gift",
+    "oilfield decor",
+    "texas wall art",
+    "gift for dad",
+    "man cave art",
+    "signed art print",
+    "screen print style",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/the-gusher/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/the-gusher.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/the-gusher.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=the-gusher",
+   "lowest_checked_usd_price": {
+    "amount": 23.0,
+    "shop": "Threadless",
+    "label": "$23",
+    "url": "https://msloboart.threadless.com/designs/the-gusher?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Threadless",
+     "label": "$23",
+     "amount": 23.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://msloboart.threadless.com/designs/the-gusher?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "fine art print",
+     "url": "https://msloboart.threadless.com/designs/the-gusher?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$23",
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-drill-bit-deep",
+   "slug": "drill-bit-deep",
+   "title": "Drill Bit Deep",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Oil and Industry",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/oil-and-industry/",
+   "set": null,
+   "description": "A tricone drill bit bores through swirling bands of colored rock in a bold, graphic cross-section. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "drill bit art",
+    "oil drilling",
+    "geology art",
+    "oilfield gift",
+    "petroleum art",
+    "oilfield decor",
+    "texas wall art",
+    "gift for dad",
+    "man cave art",
+    "signed art print",
+    "screen print style",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/drill-bit-deep/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/drill-bit-deep.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/drill-bit-deep.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=drill-bit-deep",
+   "lowest_checked_usd_price": {
+    "amount": 58.0,
+    "shop": "Pixels",
+    "label": "from $58",
+    "url": "https://msloboart.pixels.com/featured/drill-bit-deep-drill-bit-oil-field-wall-art-by-m-slobo-drill-bit-deep.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Pixels",
+     "label": "from $58",
+     "amount": 58.0,
+     "currency": "USD",
+     "starting_price": true,
+     "url": "https://msloboart.pixels.com/featured/drill-bit-deep-drill-bit-oil-field-wall-art-by-m-slobo-drill-bit-deep.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/featured/drill-bit-deep-drill-bit-oil-field-wall-art-by-m-slobo-drill-bit-deep.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Pixels",
+     "what": "this print, sizes and frames",
+     "url": "https://msloboart.pixels.com/featured/drill-bit-deep-drill-bit-oil-field-wall-art-by-m-slobo-drill-bit-deep.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "from $58",
+     "primary": false
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-flare-stack",
+   "slug": "flare-stack",
+   "title": "Flare Stack",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Oil and Industry",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/oil-and-industry/",
+   "set": null,
+   "description": "A refinery flare stack burns bright orange against a violet dusk in strong flat shapes. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "flare stack",
+    "refinery art",
+    "oil and gas",
+    "industrial art",
+    "energy poster",
+    "oilfield decor",
+    "texas wall art",
+    "gift for dad",
+    "man cave art",
+    "signed art print",
+    "screen print style",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/flare-stack/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/flare-stack.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/flare-stack.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=flare-stack",
+   "lowest_checked_usd_price": {
+    "amount": 58.0,
+    "shop": "Pixels",
+    "label": "from $58",
+    "url": "https://msloboart.pixels.com/featured/flare-stack-flare-stack-oil-field-wall-art-by-m-slobo-flare-stack.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Pixels",
+     "label": "from $58",
+     "amount": 58.0,
+     "currency": "USD",
+     "starting_price": true,
+     "url": "https://msloboart.pixels.com/featured/flare-stack-flare-stack-oil-field-wall-art-by-m-slobo-flare-stack.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/featured/flare-stack-flare-stack-oil-field-wall-art-by-m-slobo-flare-stack.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Pixels",
+     "what": "this print, sizes and frames",
+     "url": "https://msloboart.pixels.com/featured/flare-stack-flare-stack-oil-field-wall-art-by-m-slobo-flare-stack.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "from $58",
+     "primary": false
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-refinery-lights",
+   "slug": "refinery-lights",
+   "title": "Refinery Lights",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Oil and Industry",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/oil-and-industry/",
+   "set": null,
+   "description": "A refinery glitters with lights across the water at night, steam rising into the dark sky. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "refinery art",
+    "industrial night",
+    "houston art",
+    "petrochemical",
+    "city lights",
+    "oilfield decor",
+    "texas wall art",
+    "gift for dad",
+    "man cave art",
+    "signed art print",
+    "screen print style",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/refinery-lights/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/refinery-lights.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/refinery-lights.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=refinery-lights",
+   "lowest_checked_usd_price": {
+    "amount": 58.0,
+    "shop": "Pixels",
+    "label": "from $58",
+    "url": "https://msloboart.pixels.com/featured/refinery-lights-refinery-oil-field-wall-art-by-m-slobo-refinery-lights.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Pixels",
+     "label": "from $58",
+     "amount": 58.0,
+     "currency": "USD",
+     "starting_price": true,
+     "url": "https://msloboart.pixels.com/featured/refinery-lights-refinery-oil-field-wall-art-by-m-slobo-refinery-lights.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/featured/refinery-lights-refinery-oil-field-wall-art-by-m-slobo-refinery-lights.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Pixels",
+     "what": "this print, sizes and frames",
+     "url": "https://msloboart.pixels.com/featured/refinery-lights-refinery-oil-field-wall-art-by-m-slobo-refinery-lights.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "from $58",
+     "primary": false
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-lone-star-pumpjack",
+   "slug": "lone-star-pumpjack",
+   "title": "Lone Star Pumpjack",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Oil and Industry",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/oil-and-industry/",
+   "set": null,
+   "description": "A lone pumpjack works beneath a sweeping Milky Way and a bright white star. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "pumpjack art",
+    "milky way",
+    "night sky art",
+    "lone star",
+    "oil field art",
+    "oilfield decor",
+    "texas wall art",
+    "gift for dad",
+    "man cave art",
+    "signed art print",
+    "screen print style",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/lone-star-pumpjack/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/lone-star-pumpjack.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/lone-star-pumpjack.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=lone-star-pumpjack",
+   "lowest_checked_usd_price": {
+    "amount": 58.0,
+    "shop": "Pixels",
+    "label": "from $58",
+    "url": "https://msloboart.pixels.com/featured/lone-star-pumpjack-pumpjack-oil-field-wall-art-by-m-slobo-lone-star-pumpjack.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Pixels",
+     "label": "from $58",
+     "amount": 58.0,
+     "currency": "USD",
+     "starting_price": true,
+     "url": "https://msloboart.pixels.com/featured/lone-star-pumpjack-pumpjack-oil-field-wall-art-by-m-slobo-lone-star-pumpjack.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/featured/lone-star-pumpjack-pumpjack-oil-field-wall-art-by-m-slobo-lone-star-pumpjack.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Pixels",
+     "what": "this print, sizes and frames",
+     "url": "https://msloboart.pixels.com/featured/lone-star-pumpjack-pumpjack-oil-field-wall-art-by-m-slobo-lone-star-pumpjack.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "from $58",
+     "primary": false
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-harbor-at-dusk",
+   "slug": "harbor-at-dusk",
+   "title": "Harbor at Dusk",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Oil and Industry",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/oil-and-industry/",
+   "set": null,
+   "description": "Container cranes and a ship glide through the Houston Ship Channel as reflected sunset light ribbons across the water. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "port of houston",
+    "ship channel",
+    "harbor art",
+    "shipping cranes",
+    "industrial art",
+    "oilfield decor",
+    "texas wall art",
+    "gift for dad",
+    "man cave art",
+    "signed art print",
+    "screen print style",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/harbor-at-dusk/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/harbor-at-dusk.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/harbor-at-dusk.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=harbor-at-dusk",
+   "lowest_checked_usd_price": {
+    "amount": 58.0,
+    "shop": "Pixels",
+    "label": "from $58",
+    "url": "https://msloboart.pixels.com/featured/harbor-at-dusk-port-of-houston-oil-field-wall-art-by-m-slobo-harbor-at-dusk.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Pixels",
+     "label": "from $58",
+     "amount": 58.0,
+     "currency": "USD",
+     "starting_price": true,
+     "url": "https://msloboart.pixels.com/featured/harbor-at-dusk-port-of-houston-oil-field-wall-art-by-m-slobo-harbor-at-dusk.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/featured/harbor-at-dusk-port-of-houston-oil-field-wall-art-by-m-slobo-harbor-at-dusk.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Pixels",
+     "what": "this print, sizes and frames",
+     "url": "https://msloboart.pixels.com/featured/harbor-at-dusk-port-of-houston-oil-field-wall-art-by-m-slobo-harbor-at-dusk.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "from $58",
+     "primary": false
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-courage",
+   "slug": "courage",
+   "title": "Courage",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Word Posters",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/word-posters/",
+   "set": null,
+   "description": "COURAGE in giant letters filled with a rocket launching over the Gulf, finished with glossy paint drips and gold flecks. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "courage poster",
+    "motivational art",
+    "word art",
+    "typography print",
+    "office decor",
+    "inspirational quote",
+    "motivational print",
+    "office wall art",
+    "dorm decor",
+    "signed art print",
+    "graduation gift",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/courage/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/courage.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/courage.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=courage",
+   "lowest_checked_usd_price": {
+    "amount": 10.0,
+    "shop": "TeePublic",
+    "label": "$10",
+    "url": "https://www.teepublic.com/poster-and-art/103458827-courage?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Pixels",
+     "label": "from $58",
+     "amount": 58.0,
+     "currency": "USD",
+     "starting_price": true,
+     "url": "https://msloboart.pixels.com/featured/courage-courage-word-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    },
+    {
+     "shop": "TeePublic",
+     "label": "$10",
+     "amount": 10.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://www.teepublic.com/poster-and-art/103458827-courage?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "this print on canvas, metal, framed",
+     "url": "https://fineartamerica.com/featured/courage-courage-word-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Pixels",
+     "what": "this print, sizes and frames",
+     "url": "https://msloboart.pixels.com/featured/courage-courage-word-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "from $58",
+     "primary": false
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "TeePublic",
+     "what": "art print",
+     "url": "https://www.teepublic.com/poster-and-art/103458827-courage?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$10",
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-rise",
+   "slug": "rise",
+   "title": "Rise",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Word Posters",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/word-posters/",
+   "set": null,
+   "description": "RISE in towering letters filled with Texas skyline and sunrise imagery over expressive navy brushwork. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "rise poster",
+    "motivational art",
+    "word art",
+    "typography print",
+    "office decor",
+    "inspirational quote",
+    "motivational print",
+    "office wall art",
+    "dorm decor",
+    "signed art print",
+    "graduation gift",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/rise/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/rise.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/rise.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=rise",
+   "lowest_checked_usd_price": {
+    "amount": 58.0,
+    "shop": "Pixels",
+    "label": "from $58",
+    "url": "https://msloboart.pixels.com/featured/rise-rise-word-art-by-m-slobo-rise.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Pixels",
+     "label": "from $58",
+     "amount": 58.0,
+     "currency": "USD",
+     "starting_price": true,
+     "url": "https://msloboart.pixels.com/featured/rise-rise-word-art-by-m-slobo-rise.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/featured/rise-rise-word-art-by-m-slobo-rise.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Pixels",
+     "what": "this print, sizes and frames",
+     "url": "https://msloboart.pixels.com/featured/rise-rise-word-art-by-m-slobo-rise.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "from $58",
+     "primary": false
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-forward",
+   "slug": "forward",
+   "title": "Forward",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Word Posters",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/word-posters/",
+   "set": null,
+   "description": "FORWARD stacked in bold letters filled with Houston industry and sky, with glossy drips below. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "forward poster",
+    "motivational art",
+    "word art",
+    "typography print",
+    "office decor",
+    "inspirational quote",
+    "motivational print",
+    "office wall art",
+    "dorm decor",
+    "signed art print",
+    "graduation gift",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/forward/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/forward.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/forward.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=forward",
+   "lowest_checked_usd_price": {
+    "amount": 58.0,
+    "shop": "Pixels",
+    "label": "from $58",
+    "url": "https://msloboart.pixels.com/featured/forward-forward-word-art-by-m-slobo-forward.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Pixels",
+     "label": "from $58",
+     "amount": 58.0,
+     "currency": "USD",
+     "starting_price": true,
+     "url": "https://msloboart.pixels.com/featured/forward-forward-word-art-by-m-slobo-forward.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/featured/forward-forward-word-art-by-m-slobo-forward.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Pixels",
+     "what": "this print, sizes and frames",
+     "url": "https://msloboart.pixels.com/featured/forward-forward-word-art-by-m-slobo-forward.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "from $58",
+     "primary": false
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-grit",
+   "slug": "grit",
+   "title": "Grit",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Word Posters",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/word-posters/",
+   "set": null,
+   "description": "GRIT in heavy letters filled with a bronc rider and western landscape, splashed with paint and gold. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "grit poster",
+    "motivational art",
+    "rodeo art",
+    "typography print",
+    "office decor",
+    "inspirational quote",
+    "motivational print",
+    "office wall art",
+    "dorm decor",
+    "signed art print",
+    "graduation gift",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/grit/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/grit.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/grit.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=grit",
+   "lowest_checked_usd_price": {
+    "amount": 58.0,
+    "shop": "Pixels",
+    "label": "from $58",
+    "url": "https://msloboart.pixels.com/featured/grit-grit-word-art-by-m-slobo-grit.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Pixels",
+     "label": "from $58",
+     "amount": 58.0,
+     "currency": "USD",
+     "starting_price": true,
+     "url": "https://msloboart.pixels.com/featured/grit-grit-word-art-by-m-slobo-grit.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/featured/grit-grit-word-art-by-m-slobo-grit.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Pixels",
+     "what": "this print, sizes and frames",
+     "url": "https://msloboart.pixels.com/featured/grit-grit-word-art-by-m-slobo-grit.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "from $58",
+     "primary": false
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-windswept-wheat",
+   "slug": "windswept-wheat",
+   "title": "Windswept Wheat",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Prairie Fables",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/prairie-fables/",
+   "set": null,
+   "description": "A wind-bent tree stands alone in a golden wheat field under a wide blue sky. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "wheat field",
+    "windswept tree",
+    "landscape print",
+    "farmhouse art",
+    "golden field",
+    "texas wall art",
+    "watercolor print",
+    "storybook art",
+    "gift for her",
+    "signed art print",
+    "fine art print",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/windswept-wheat/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/windswept-wheat.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/windswept-wheat.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 747,
+   "aspect_ratio": 1.3387,
+   "orientation": "landscape",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=windswept-wheat",
+   "lowest_checked_usd_price": {
+    "amount": 23.0,
+    "shop": "Threadless",
+    "label": "$23",
+    "url": "https://msloboart.threadless.com/designs/windswept-wheat?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Threadless",
+     "label": "$23",
+     "amount": 23.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://msloboart.threadless.com/designs/windswept-wheat?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "fine art print",
+     "url": "https://msloboart.threadless.com/designs/windswept-wheat?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$23",
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-porch-window-breeze",
+   "slug": "porch-window-breeze",
+   "title": "Porch Window Breeze",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Prairie Fables",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/prairie-fables/",
+   "set": null,
+   "description": "Curtains billow through an open porch window as wildflowers sway beyond - a breezy Texas afternoon. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "porch art",
+    "window painting",
+    "farmhouse decor",
+    "cozy art",
+    "breeze art",
+    "texas wall art",
+    "watercolor print",
+    "storybook art",
+    "gift for her",
+    "signed art print",
+    "fine art print",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/porch-window-breeze/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/porch-window-breeze.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/porch-window-breeze.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 671,
+   "aspect_ratio": 1.4903,
+   "orientation": "landscape",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=porch-window-breeze",
+   "lowest_checked_usd_price": {
+    "amount": 23.0,
+    "shop": "Threadless",
+    "label": "$23",
+    "url": "https://msloboart.threadless.com/designs/porch-window-breeze?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Threadless",
+     "label": "$23",
+     "amount": 23.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://msloboart.threadless.com/designs/porch-window-breeze?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "fine art print",
+     "url": "https://msloboart.threadless.com/designs/porch-window-breeze?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$23",
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-gulf-sail",
+   "slug": "gulf-sail",
+   "title": "Gulf Sail",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Prairie Fables",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/prairie-fables/",
+   "set": null,
+   "description": "A small sailboat rides stylized Gulf waves under a pastel sky, a red starfish in the foam. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "sailboat art",
+    "ocean waves",
+    "coastal decor",
+    "gulf coast",
+    "nautical print",
+    "texas wall art",
+    "watercolor print",
+    "storybook art",
+    "gift for her",
+    "signed art print",
+    "fine art print",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/gulf-sail/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/gulf-sail.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/gulf-sail.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 671,
+   "aspect_ratio": 1.4903,
+   "orientation": "landscape",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=gulf-sail",
+   "lowest_checked_usd_price": {
+    "amount": 23.0,
+    "shop": "Threadless",
+    "label": "$23",
+    "url": "https://msloboart.threadless.com/designs/gulf-sail?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Threadless",
+     "label": "$23",
+     "amount": 23.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://msloboart.threadless.com/designs/gulf-sail?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "fine art print",
+     "url": "https://msloboart.threadless.com/designs/gulf-sail?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$23",
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-against-the-wind",
+   "slug": "against-the-wind",
+   "title": "Against the Wind",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Prairie Fables",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/prairie-fables/",
+   "set": null,
+   "description": "A couple leans into a prairie wind as a hat and letters fly away - a love story told in swirls of dust, in a watercolor style. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "couple art",
+    "windy day",
+    "romantic print",
+    "prairie art",
+    "anniversary gift",
+    "texas wall art",
+    "watercolor print",
+    "storybook art",
+    "gift for her",
+    "signed art print",
+    "fine art print",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/against-the-wind/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/against-the-wind.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/against-the-wind.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 750,
+   "aspect_ratio": 1.3333,
+   "orientation": "landscape",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=against-the-wind",
+   "lowest_checked_usd_price": {
+    "amount": 23.0,
+    "shop": "Threadless",
+    "label": "$23",
+    "url": "https://msloboart.threadless.com/designs/against-the-wind?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Threadless",
+     "label": "$23",
+     "amount": 23.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://msloboart.threadless.com/designs/against-the-wind?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "fine art print",
+     "url": "https://msloboart.threadless.com/designs/against-the-wind?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$23",
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-wild-horses-of-the-plains",
+   "slug": "wild-horses-of-the-plains",
+   "title": "Wild Horses of the Plains",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Prairie Fables",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/prairie-fables/",
+   "set": null,
+   "description": "A herd of wild horses thunders across a pastel prairie under a soaring hawk - wide-format for over the sofa. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "wild horses",
+    "horse wall art",
+    "western decor",
+    "mustang print",
+    "over sofa art",
+    "texas wall art",
+    "watercolor print",
+    "storybook art",
+    "gift for her",
+    "signed art print",
+    "fine art print",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/wild-horses-of-the-plains/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/wild-horses-of-the-plains.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/wild-horses-of-the-plains.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 671,
+   "aspect_ratio": 1.4903,
+   "orientation": "landscape",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=wild-horses-of-the-plains",
+   "lowest_checked_usd_price": {
+    "amount": 23.0,
+    "shop": "Threadless",
+    "label": "$23",
+    "url": "https://msloboart.threadless.com/designs/wild-horses-of-the-plains?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Threadless",
+     "label": "$23",
+     "amount": 23.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://msloboart.threadless.com/designs/wild-horses-of-the-plains?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "fine art print",
+     "url": "https://msloboart.threadless.com/designs/wild-horses-of-the-plains?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$23",
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-bluebonnet-bunny",
+   "slug": "bluebonnet-bunny",
+   "title": "Bluebonnet Bunny",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Prairie Fables",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/prairie-fables/",
+   "set": "Wildflower Friends set 1/3",
+   "description": "A cottontail in a tiny straw hat sits among Texas bluebonnets at golden hour. Part of the Wildflower Friends set of 3. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "bunny art",
+    "bluebonnets",
+    "rabbit print",
+    "nursery decor",
+    "wildflower set",
+    "texas wall art",
+    "watercolor print",
+    "storybook art",
+    "gift for her",
+    "signed art print",
+    "fine art print",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/bluebonnet-bunny/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/bluebonnet-bunny.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/bluebonnet-bunny.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=bluebonnet-bunny",
+   "lowest_checked_usd_price": {
+    "amount": 23.0,
+    "shop": "Threadless",
+    "label": "$23",
+    "url": "https://msloboart.threadless.com/designs/bluebonnet-bunny?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Threadless",
+     "label": "$23",
+     "amount": 23.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://msloboart.threadless.com/designs/bluebonnet-bunny?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "fine art print",
+     "url": "https://msloboart.threadless.com/designs/bluebonnet-bunny?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$23",
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-paintbrush-hummingbird",
+   "slug": "paintbrush-hummingbird",
+   "title": "Paintbrush Hummingbird",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Prairie Fables",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/prairie-fables/",
+   "set": "Wildflower Friends set 2/3",
+   "description": "A ruby-throated hummingbird sips from Indian paintbrush and bluebonnets. Part of the Wildflower Friends set of 3. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "hummingbird art",
+    "paintbrush flower",
+    "bird print",
+    "wildflower set",
+    "floral bird",
+    "texas wall art",
+    "watercolor print",
+    "storybook art",
+    "gift for her",
+    "signed art print",
+    "fine art print",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/paintbrush-hummingbird/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/paintbrush-hummingbird.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/paintbrush-hummingbird.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=paintbrush-hummingbird",
+   "lowest_checked_usd_price": {
+    "amount": 23.0,
+    "shop": "Threadless",
+    "label": "$23",
+    "url": "https://msloboart.threadless.com/designs/paintbrush-hummingbird?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Threadless",
+     "label": "$23",
+     "amount": 23.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://msloboart.threadless.com/designs/paintbrush-hummingbird?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "fine art print",
+     "url": "https://msloboart.threadless.com/designs/paintbrush-hummingbird?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$23",
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-firewheel-fox",
+   "slug": "firewheel-fox",
+   "title": "Firewheel Fox",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Prairie Fables",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/prairie-fables/",
+   "set": "Wildflower Friends set 3/3",
+   "description": "A fox kit sleeps curled in firewheel wildflowers at sunset. Part of the Wildflower Friends set of 3. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "fox art",
+    "fox kit",
+    "firewheel flower",
+    "nursery decor",
+    "wildflower set",
+    "texas wall art",
+    "watercolor print",
+    "storybook art",
+    "gift for her",
+    "signed art print",
+    "fine art print",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/firewheel-fox/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/firewheel-fox.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/firewheel-fox.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=firewheel-fox",
+   "lowest_checked_usd_price": {
+    "amount": 23.0,
+    "shop": "Threadless",
+    "label": "$23",
+    "url": "https://msloboart.threadless.com/designs/firewheel-fox?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Threadless",
+     "label": "$23",
+     "amount": 23.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://msloboart.threadless.com/designs/firewheel-fox?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "fine art print",
+     "url": "https://msloboart.threadless.com/designs/firewheel-fox?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$23",
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-armadillo-moon",
+   "slug": "armadillo-moon",
+   "title": "Armadillo Moon",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Prairie Fables",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/prairie-fables/",
+   "set": null,
+   "description": "An armadillo gazes up at a glowing full moon over a moonlit prairie. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "armadillo art",
+    "full moon",
+    "moon print",
+    "texas animal",
+    "night sky art",
+    "texas wall art",
+    "watercolor print",
+    "storybook art",
+    "gift for her",
+    "signed art print",
+    "fine art print",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/armadillo-moon/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/armadillo-moon.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/armadillo-moon.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1363,
+   "aspect_ratio": 0.7337,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=armadillo-moon",
+   "lowest_checked_usd_price": {
+    "amount": 23.0,
+    "shop": "Threadless",
+    "label": "$23",
+    "url": "https://msloboart.threadless.com/designs/armadillo-moon?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Threadless",
+     "label": "$23",
+     "amount": 23.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://msloboart.threadless.com/designs/armadillo-moon?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "fine art print",
+     "url": "https://msloboart.threadless.com/designs/armadillo-moon?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$23",
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-roadrunner-sunrise",
+   "slug": "roadrunner-sunrise",
+   "title": "Roadrunner Sunrise",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Prairie Fables",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/prairie-fables/",
+   "set": null,
+   "description": "A roadrunner races down a dusty trail past prickly pear at sunrise. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "roadrunner art",
+    "desert bird",
+    "cactus art",
+    "southwest decor",
+    "texas bird",
+    "texas wall art",
+    "watercolor print",
+    "storybook art",
+    "gift for her",
+    "signed art print",
+    "fine art print",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/roadrunner-sunrise/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/roadrunner-sunrise.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/roadrunner-sunrise.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1441,
+   "aspect_ratio": 0.694,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=roadrunner-sunrise",
+   "lowest_checked_usd_price": {
+    "amount": 23.0,
+    "shop": "Threadless",
+    "label": "$23",
+    "url": "https://msloboart.threadless.com/designs/roadrunner-sunrise?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Threadless",
+     "label": "$23",
+     "amount": 23.0,
+     "currency": "USD",
+     "starting_price": false,
+     "url": "https://msloboart.threadless.com/designs/roadrunner-sunrise?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "fine art print",
+     "url": "https://msloboart.threadless.com/designs/roadrunner-sunrise?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "$23",
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-pumpjack-dawn",
+   "slug": "pumpjack-dawn",
+   "title": "Pumpjack Dawn",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Oil and Industry",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/oil-and-industry/",
+   "set": "Pumpjack Hours set 1/3",
+   "description": "A pumpjack against a rising half sun in bands of peach and gold. Part of the Pumpjack Hours set: dawn, noon and night. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "pumpjack art",
+    "sunrise poster",
+    "oil field art",
+    "triptych set",
+    "sun print",
+    "oilfield decor",
+    "texas wall art",
+    "gift for dad",
+    "man cave art",
+    "signed art print",
+    "screen print style",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/pumpjack-dawn/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/pumpjack-dawn.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/pumpjack-dawn.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=pumpjack-dawn",
+   "lowest_checked_usd_price": {
+    "amount": 58.0,
+    "shop": "Pixels",
+    "label": "from $58",
+    "url": "https://msloboart.pixels.com/featured/pumpjack-dawn-pumpjack-oil-field-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Pixels",
+     "label": "from $58",
+     "amount": 58.0,
+     "currency": "USD",
+     "starting_price": true,
+     "url": "https://msloboart.pixels.com/featured/pumpjack-dawn-pumpjack-oil-field-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/featured/pumpjack-dawn-pumpjack-oil-field-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Pixels",
+     "what": "this print, sizes and frames",
+     "url": "https://msloboart.pixels.com/featured/pumpjack-dawn-pumpjack-oil-field-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "from $58",
+     "primary": false
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-pumpjack-noon",
+   "slug": "pumpjack-noon",
+   "title": "Pumpjack Noon",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Oil and Industry",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/oil-and-industry/",
+   "set": "Pumpjack Hours set 2/3",
+   "description": "A pumpjack under a blazing noon sun in hot orange. Part of the Pumpjack Hours set: dawn, noon and night. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "pumpjack art",
+    "sun poster",
+    "oil field art",
+    "triptych set",
+    "texas heat",
+    "oilfield decor",
+    "texas wall art",
+    "gift for dad",
+    "man cave art",
+    "signed art print",
+    "screen print style",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/pumpjack-noon/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/pumpjack-noon.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/pumpjack-noon.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=pumpjack-noon",
+   "lowest_checked_usd_price": {
+    "amount": 58.0,
+    "shop": "Pixels",
+    "label": "from $58",
+    "url": "https://msloboart.pixels.com/featured/pumpjack-noon-pumpjack-oil-field-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Pixels",
+     "label": "from $58",
+     "amount": 58.0,
+     "currency": "USD",
+     "starting_price": true,
+     "url": "https://msloboart.pixels.com/featured/pumpjack-noon-pumpjack-oil-field-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/featured/pumpjack-noon-pumpjack-oil-field-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Pixels",
+     "what": "this print, sizes and frames",
+     "url": "https://msloboart.pixels.com/featured/pumpjack-noon-pumpjack-oil-field-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "from $58",
+     "primary": false
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-pumpjack-night",
+   "slug": "pumpjack-night",
+   "title": "Pumpjack Night",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Oil and Industry",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/oil-and-industry/",
+   "set": "Pumpjack Hours set 3/3",
+   "description": "A pumpjack beneath a crescent moon and stars in indigo bands. Part of the Pumpjack Hours set: dawn, noon and night. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "pumpjack art",
+    "moon poster",
+    "oil field art",
+    "triptych set",
+    "night sky art",
+    "oilfield decor",
+    "texas wall art",
+    "gift for dad",
+    "man cave art",
+    "signed art print",
+    "screen print style",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/pumpjack-night/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/pumpjack-night.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/pumpjack-night.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=pumpjack-night",
+   "lowest_checked_usd_price": {
+    "amount": 58.0,
+    "shop": "Pixels",
+    "label": "from $58",
+    "url": "https://msloboart.pixels.com/featured/pumpjack-night-pumpjack-oil-field-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Pixels",
+     "label": "from $58",
+     "amount": 58.0,
+     "currency": "USD",
+     "starting_price": true,
+     "url": "https://msloboart.pixels.com/featured/pumpjack-night-pumpjack-oil-field-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/featured/pumpjack-night-pumpjack-oil-field-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Pixels",
+     "what": "this print, sizes and frames",
+     "url": "https://msloboart.pixels.com/featured/pumpjack-night-pumpjack-oil-field-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "from $58",
+     "primary": false
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-offshore-rig-sunset",
+   "slug": "offshore-rig-sunset",
+   "title": "Offshore Rig Sunset",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Oil and Industry",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/oil-and-industry/",
+   "set": null,
+   "description": "An offshore platform stands in the Gulf as the setting sun pours a ribbon of orange across the waves. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "offshore rig",
+    "oil platform",
+    "gulf of mexico",
+    "sunset poster",
+    "energy art",
+    "oilfield decor",
+    "texas wall art",
+    "gift for dad",
+    "man cave art",
+    "signed art print",
+    "screen print style",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/offshore-rig-sunset/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/offshore-rig-sunset.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/offshore-rig-sunset.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1373,
+   "aspect_ratio": 0.7283,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=offshore-rig-sunset",
+   "lowest_checked_usd_price": {
+    "amount": 58.0,
+    "shop": "Pixels",
+    "label": "from $58",
+    "url": "https://msloboart.pixels.com/featured/offshore-rig-sunset-offshore-rig-oil-field-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Pixels",
+     "label": "from $58",
+     "amount": 58.0,
+     "currency": "USD",
+     "starting_price": true,
+     "url": "https://msloboart.pixels.com/featured/offshore-rig-sunset-offshore-rig-oil-field-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/featured/offshore-rig-sunset-offshore-rig-oil-field-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Pixels",
+     "what": "this print, sizes and frames",
+     "url": "https://msloboart.pixels.com/featured/offshore-rig-sunset-offshore-rig-oil-field-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "from $58",
+     "primary": false
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-wind-and-oil",
+   "slug": "wind-and-oil",
+   "title": "Wind and Oil",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Oil and Industry",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/oil-and-industry/",
+   "set": null,
+   "description": "Old and new Texas energy: a pumpjack and a ridge of wind turbines at dusk. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "wind turbine art",
+    "pumpjack art",
+    "energy poster",
+    "texas energy",
+    "renewable art",
+    "oilfield decor",
+    "texas wall art",
+    "gift for dad",
+    "man cave art",
+    "signed art print",
+    "screen print style",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/wind-and-oil/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/wind-and-oil.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/wind-and-oil.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=wind-and-oil",
+   "lowest_checked_usd_price": {
+    "amount": 58.0,
+    "shop": "Pixels",
+    "label": "from $58",
+    "url": "https://msloboart.pixels.com/featured/wind-and-oil-wind-turbine-oil-field-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Pixels",
+     "label": "from $58",
+     "amount": 58.0,
+     "currency": "USD",
+     "starting_price": true,
+     "url": "https://msloboart.pixels.com/featured/wind-and-oil-wind-turbine-oil-field-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/featured/wind-and-oil-wind-turbine-oil-field-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Pixels",
+     "what": "this print, sizes and frames",
+     "url": "https://msloboart.pixels.com/featured/wind-and-oil-wind-turbine-oil-field-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "from $58",
+     "primary": false
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-brave",
+   "slug": "brave",
+   "title": "Brave",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Word Posters",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/word-posters/",
+   "set": "Brave Bold Free set 1/3",
+   "description": "BRAVE in giant letters revealing a lone cowboy facing a Texas sunrise. Part of the Brave / Bold / Free set of 3. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "brave poster",
+    "motivational art",
+    "cowboy art",
+    "word art set",
+    "office decor",
+    "inspirational quote",
+    "motivational print",
+    "office wall art",
+    "dorm decor",
+    "signed art print",
+    "graduation gift",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/brave/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/brave.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/brave.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=brave",
+   "lowest_checked_usd_price": {
+    "amount": 58.0,
+    "shop": "Pixels",
+    "label": "from $58",
+    "url": "https://msloboart.pixels.com/featured/brave-brave-word-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Pixels",
+     "label": "from $58",
+     "amount": 58.0,
+     "currency": "USD",
+     "starting_price": true,
+     "url": "https://msloboart.pixels.com/featured/brave-brave-word-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/featured/brave-brave-word-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Pixels",
+     "what": "this print, sizes and frames",
+     "url": "https://msloboart.pixels.com/featured/brave-brave-word-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "from $58",
+     "primary": false
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-bold",
+   "slug": "bold",
+   "title": "Bold",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Word Posters",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/word-posters/",
+   "set": "Brave Bold Free set 2/3",
+   "description": "BOLD in giant letters revealing a charging longhorn under a lightning sky. Part of the Brave / Bold / Free set of 3. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "bold poster",
+    "motivational art",
+    "longhorn art",
+    "word art set",
+    "office decor",
+    "inspirational quote",
+    "motivational print",
+    "office wall art",
+    "dorm decor",
+    "signed art print",
+    "graduation gift",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/bold/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/bold.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/bold.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=bold",
+   "lowest_checked_usd_price": {
+    "amount": 58.0,
+    "shop": "Pixels",
+    "label": "from $58",
+    "url": "https://msloboart.pixels.com/featured/bold-bold-word-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Pixels",
+     "label": "from $58",
+     "amount": 58.0,
+     "currency": "USD",
+     "starting_price": true,
+     "url": "https://msloboart.pixels.com/featured/bold-bold-word-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/featured/bold-bold-word-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Pixels",
+     "what": "this print, sizes and frames",
+     "url": "https://msloboart.pixels.com/featured/bold-bold-word-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "from $58",
+     "primary": false
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-free",
+   "slug": "free",
+   "title": "Free",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Word Posters",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/word-posters/",
+   "set": "Brave Bold Free set 3/3",
+   "description": "FREE in giant letters revealing wild horses running beneath a hawk. Part of the Brave / Bold / Free set of 3. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "free poster",
+    "motivational art",
+    "wild horses",
+    "word art set",
+    "office decor",
+    "inspirational quote",
+    "motivational print",
+    "office wall art",
+    "dorm decor",
+    "signed art print",
+    "graduation gift",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/free/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/free.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/free.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=free",
+   "lowest_checked_usd_price": {
+    "amount": 58.0,
+    "shop": "Pixels",
+    "label": "from $58",
+    "url": "https://msloboart.pixels.com/featured/free-free-word-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Pixels",
+     "label": "from $58",
+     "amount": 58.0,
+     "currency": "USD",
+     "starting_price": true,
+     "url": "https://msloboart.pixels.com/featured/free-free-word-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/featured/free-free-word-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Pixels",
+     "what": "this print, sizes and frames",
+     "url": "https://msloboart.pixels.com/featured/free-free-word-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "from $58",
+     "primary": false
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-howdy",
+   "slug": "howdy",
+   "title": "Howdy",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Word Posters",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/word-posters/",
+   "set": null,
+   "description": "HOWDY in giant letters revealing a Texas porch, windmill and bluebonnet fields - the perfect entryway welcome. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "howdy sign",
+    "texas decor",
+    "entryway art",
+    "western word art",
+    "housewarming gift",
+    "inspirational quote",
+    "motivational print",
+    "office wall art",
+    "dorm decor",
+    "signed art print",
+    "graduation gift",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/howdy/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/howdy.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/howdy.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=howdy",
+   "lowest_checked_usd_price": {
+    "amount": 58.0,
+    "shop": "Pixels",
+    "label": "from $58",
+    "url": "https://msloboart.pixels.com/featured/howdy-howdy-word-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Pixels",
+     "label": "from $58",
+     "amount": 58.0,
+     "currency": "USD",
+     "starting_price": true,
+     "url": "https://msloboart.pixels.com/featured/howdy-howdy-word-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/featured/howdy-howdy-word-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Pixels",
+     "what": "this print, sizes and frames",
+     "url": "https://msloboart.pixels.com/featured/howdy-howdy-word-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "from $58",
+     "primary": false
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-bloom",
+   "slug": "bloom",
+   "title": "Bloom",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Word Posters",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/word-posters/",
+   "set": null,
+   "description": "BLOOM in giant letters filled with a Texas wildflower meadow and monarch butterflies. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "bloom poster",
+    "floral word art",
+    "wildflower art",
+    "affirmation print",
+    "butterfly art",
+    "inspirational quote",
+    "motivational print",
+    "office wall art",
+    "dorm decor",
+    "signed art print",
+    "graduation gift",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/bloom/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/bloom.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/bloom.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=bloom",
+   "lowest_checked_usd_price": {
+    "amount": 58.0,
+    "shop": "Pixels",
+    "label": "from $58",
+    "url": "https://msloboart.pixels.com/featured/bloom-bloom-word-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+   },
+   "checked_prices": [
+    {
+     "shop": "Pixels",
+     "label": "from $58",
+     "amount": 58.0,
+     "currency": "USD",
+     "starting_price": true,
+     "url": "https://msloboart.pixels.com/featured/bloom-bloom-word-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer"
+    }
+   ],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "canvas, metal, framed",
+     "url": "https://fineartamerica.com/featured/bloom-bloom-word-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Pixels",
+     "what": "this print, sizes and frames",
+     "url": "https://msloboart.pixels.com/featured/bloom-bloom-word-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": "from $58",
+     "primary": false
+    },
+    {
+     "shop": "Threadless",
+     "what": "full shop",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "stretched canvas",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-la-boule",
+   "slug": "la-boule",
+   "title": "La Boule",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Art de Vivre",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/art-de-vivre/",
+   "set": null,
+   "description": "Pétanque seen from the gravel up: a steel boule arcs toward the cochonnet through a curl of Provençal dust. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "pétanque",
+    "boules",
+    "provence",
+    "art de vivre",
+    "boule en acier",
+    "art mural provence",
+    "french wall art",
+    "french wall art",
+    "art mural français",
+    "tirage d’art signé",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/la-boule/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/la-boule.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/la-boule.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 747,
+   "aspect_ratio": 1.3387,
+   "orientation": "landscape",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=la-boule",
+   "lowest_checked_usd_price": null,
+   "checked_prices": [],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "papier coton, toile, encadré",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "boutique",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "TeePublic",
+     "what": "affiches",
+     "url": "https://www.teepublic.com/user/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "toile tendue",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-la-cave-de-craie",
+   "slug": "la-cave-de-craie",
+   "title": "La Cave de Craie",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Art de Vivre",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/art-de-vivre/",
+   "set": null,
+   "description": "Champagne vines above, the chalk cellar below, bottles resting on the riddling rack, joined by roots and rising golden bubbles. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "champagne",
+    "cave de craie",
+    "vignoble",
+    "craie",
+    "champagne art",
+    "wine cellar art",
+    "french wall art",
+    "art mural français",
+    "tirage d’art signé",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/la-cave-de-craie/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/la-cave-de-craie.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/la-cave-de-craie.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1500,
+   "aspect_ratio": 0.6667,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=la-cave-de-craie",
+   "lowest_checked_usd_price": null,
+   "checked_prices": [],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "papier coton, toile, encadré",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "boutique",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "TeePublic",
+     "what": "affiches",
+     "url": "https://www.teepublic.com/user/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "toile tendue",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-le-four-a-pain",
+   "slug": "le-four-a-pain",
+   "title": "Le Four à Pain",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Art de Vivre",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/art-de-vivre/",
+   "set": null,
+   "description": "Midnight at the bakery: flour-dusted hands slide a country loaf into the wood-fired oven in a swirl of embers and flour. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "boulanger",
+    "pain",
+    "four à pain",
+    "boulangerie",
+    "bakery art",
+    "bread print",
+    "kitchen wall art",
+    "french wall art",
+    "art mural français",
+    "tirage d’art signé",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/le-four-a-pain/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/le-four-a-pain.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/le-four-a-pain.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1241,
+   "aspect_ratio": 0.8058,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=le-four-a-pain",
+   "lowest_checked_usd_price": null,
+   "checked_prices": [],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "papier coton, toile, encadré",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "boutique",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "TeePublic",
+     "what": "affiches",
+     "url": "https://www.teepublic.com/user/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "toile tendue",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-le-comptoir-de-zinc",
+   "slug": "le-comptoir-de-zinc",
+   "title": "Le Comptoir de Zinc",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Art de Vivre",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/art-de-vivre/",
+   "set": null,
+   "description": "A steaming café crème on a Parisian bistro zinc, evening rain behind the window. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "café",
+    "comptoir en zinc",
+    "bistrot",
+    "paris café",
+    "bistro art",
+    "café wall art",
+    "french wall art",
+    "art mural français",
+    "tirage d’art signé",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/le-comptoir-de-zinc/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/le-comptoir-de-zinc.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/le-comptoir-de-zinc.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1000,
+   "aspect_ratio": 1.0,
+   "orientation": "square",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=le-comptoir-de-zinc",
+   "lowest_checked_usd_price": null,
+   "checked_prices": [],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "papier coton, toile, encadré",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "boutique",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "TeePublic",
+     "what": "affiches",
+     "url": "https://www.teepublic.com/user/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "toile tendue",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-la-rabasse",
+   "slug": "la-rabasse",
+   "title": "La Rabasse",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Art de Vivre",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/art-de-vivre/",
+   "set": null,
+   "description": "The truffle hunt at dawn in a Périgord oak wood: the dog unearths a black truffle in the mist. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "truffe",
+    "rabasse",
+    "périgord",
+    "chien truffier",
+    "truffle hunt art",
+    "forêt d’automne",
+    "french wall art",
+    "art mural français",
+    "tirage d’art signé",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/la-rabasse/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/la-rabasse.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/la-rabasse.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 806,
+   "aspect_ratio": 1.2407,
+   "orientation": "landscape",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=la-rabasse",
+   "lowest_checked_usd_price": null,
+   "checked_prices": [],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "papier coton, toile, encadré",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "boutique",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "TeePublic",
+     "what": "affiches",
+     "url": "https://www.teepublic.com/user/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "toile tendue",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-l-atelier",
+   "slug": "l-atelier",
+   "title": "L'Atelier",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Art de Vivre",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/art-de-vivre/",
+   "set": null,
+   "description": "In a Paris couture atelier, silk rises like a wave beside the shears and pincushion. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "haute couture",
+    "atelier de couture",
+    "mode",
+    "couture art",
+    "fashion wall art",
+    "boutique decor",
+    "french wall art",
+    "art mural français",
+    "tirage d’art signé",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/l-atelier/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/l-atelier.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/l-atelier.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 1339,
+   "aspect_ratio": 0.7468,
+   "orientation": "portrait",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=l-atelier",
+   "lowest_checked_usd_price": null,
+   "checked_prices": [],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "papier coton, toile, encadré",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "boutique",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "TeePublic",
+     "what": "affiches",
+     "url": "https://www.teepublic.com/user/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "toile tendue",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-la-maree-basse",
+   "slug": "la-maree-basse",
+   "title": "La Marée Basse",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Art de Vivre",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/art-de-vivre/",
+   "set": null,
+   "description": "Low tide at the Breton oyster beds: iron tables, a wicker basket and the foam returning at dusk. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "huîtres",
+    "marée basse",
+    "parcs à huîtres",
+    "bassin d’arcachon",
+    "oyster art",
+    "seaside art",
+    "french wall art",
+    "art mural français",
+    "tirage d’art signé",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/la-maree-basse/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/la-maree-basse.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/la-maree-basse.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 667,
+   "aspect_ratio": 1.4993,
+   "orientation": "landscape",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=la-maree-basse",
+   "lowest_checked_usd_price": null,
+   "checked_prices": [],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "papier coton, toile, encadré",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "boutique",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "TeePublic",
+     "what": "affiches",
+     "url": "https://www.teepublic.com/user/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "toile tendue",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "msloboart-la-grande-table",
+   "slug": "la-grande-table",
+   "title": "La Grande Table",
+   "artist": "M. Slobo",
+   "brand": "MSloboArt",
+   "series": "Art de Vivre",
+   "series_url": "https://alwaysjungle.github.io/msloboart/collections/art-de-vivre/",
+   "set": null,
+   "description": "Finale: the long Sunday table at twilight, Burgundy wine, candles, bread and the evening star. Signed by the artist M. Slobo and finished with painterly drips and gold flecks.",
+   "medium": "Fine-art digital print, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order.",
+   "tags": [
+    "table dressée",
+    "dimanche en famille",
+    "repas de famille",
+    "art de la table",
+    "dining room art",
+    "panoramic art",
+    "french wall art",
+    "art mural français",
+    "tirage d’art signé",
+    "M Slobo"
+   ],
+   "url": "https://alwaysjungle.github.io/msloboart/art/la-grande-table/",
+   "image": "https://alwaysjungle.github.io/msloboart/img/full/la-grande-table.jpg",
+   "thumbnail": "https://alwaysjungle.github.io/msloboart/img/thumb/la-grande-table.jpg",
+   "image_width_px": 1000,
+   "image_height_px": 558,
+   "aspect_ratio": 1.7921,
+   "orientation": "landscape",
+   "visualizer_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=la-grande-table",
+   "lowest_checked_usd_price": null,
+   "checked_prices": [],
+   "buy_links": [
+    {
+     "shop": "Fine Art America",
+     "what": "papier coton, toile, encadré",
+     "url": "https://fineartamerica.com/profiles/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": true
+    },
+    {
+     "shop": "Threadless",
+     "what": "boutique",
+     "url": "https://msloboart.threadless.com?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "TeePublic",
+     "what": "affiches",
+     "url": "https://www.teepublic.com/user/msloboart?utm_source=msloboart&utm_medium=gallery&utm_campaign=visualizer",
+     "price": null,
+     "primary": false
+    },
+    {
+     "shop": "Zazzle",
+     "what": "toile tendue",
+     "url": "https://www.zazzle.com/store/msloboart",
+     "price": null,
+     "primary": false
+    }
+   ]
+  }
+ ]
+}

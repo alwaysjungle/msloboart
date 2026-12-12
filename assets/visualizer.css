@@ -54,3 +54,5 @@ noscript p{background:#fff3e0;padding:1rem;border-radius:4px}
 [hidden]{display:none!important}
 .vz>*{min-width:0}#vz-canvas{max-width:100%}
 .vz-bar button.btn{font:inherit;font-size:.86rem;cursor:pointer}.vz-bar .btn.ghost{background:transparent}.vz-bar .btn.ghost:hover{background:#2f2b26}
+
+/* w16 orientation filter */.vz-orient{margin:.5rem 0 .3rem}.vz-orient .chip{font-weight:600}
