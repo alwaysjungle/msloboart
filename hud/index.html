@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer">
+<title>MSloboArt // Live Traffic HUD</title>
+<style>
+:root{--bg:#05080a;--panel:#0b1114;--line:#16252b;--txt:#cfe3dc;--dim:#6f8a86;--grn:#2bff88;--amb:#ffb020;--red:#ff4d5e;--cy:#39d0ff}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.4 ui-sans-serif,system-ui,Segoe UI,Roboto,sans-serif}
+body{background-image:radial-gradient(circle at 20% 0,#0d1d1a 0,transparent 45%),repeating-linear-gradient(0deg,transparent 0 3px,rgba(255,255,255,.012) 3px 4px)}
+.mono{font-family:ui-monospace,SFMono-Regular,Consolas,"JetBrains Mono",monospace}
+header{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding:12px 18px;background:rgba(5,8,10,.92);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.brand{font-weight:800;letter-spacing:.14em;color:var(--grn);text-shadow:0 0 12px rgba(43,255,136,.35)}
+.sp{flex:1}.chip{display:inline-flex;gap:6px;align-items:center;padding:5px 10px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--txt)}
+button,.btn{cursor:pointer;font:600 12px/1 ui-monospace,Consolas,monospace;letter-spacing:.05em;text-transform:uppercase;color:var(--bg);background:var(--grn);border:0;border-radius:6px;padding:8px 12px;text-decoration:none;display:inline-block}
+.btn.ghost,button.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}.btn.ghost:hover,button.ghost:hover{border-color:var(--grn);color:var(--grn)}
+button.on{background:var(--amb)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--dim);display:inline-block}.dot.g{background:var(--grn);box-shadow:0 0 8px var(--grn);animation:p 2s infinite}.dot.a{background:var(--amb);box-shadow:0 0 8px var(--amb)}.dot.r{background:var(--red)}
+@keyframes p{50%{opacity:.35}}
+main{padding:18px;display:grid;gap:18px;max-width:1800px;margin:0 auto}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.kpi,.panel,.card{background:linear-gradient(180deg,#0c1417,#081012);border:1px solid var(--line);border-radius:10px}
+.kpi{padding:16px 18px;position:relative;overflow:hidden}.kpi:before{content:"";position:absolute;inset:0 0 auto 0;height:2px;background:var(--grn);opacity:.6}
+.kpi .l{color:var(--dim);font-size:11px;letter-spacing:.14em;text-transform:uppercase}.kpi .v{font-size:44px;font-weight:700;color:#fff;margin-top:6px}.kpi .s{color:var(--dim);font-size:12px}
+.grid2{display:grid;grid-template-columns:minmax(320px,1fr) minmax(320px,2fr);gap:18px}@media(max-width:1000px){.grid2{grid-template-columns:1fr}}
+.panel{padding:14px 16px}.panel h2{margin:0 0 10px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--cy)}
+table{width:100%;border-collapse:collapse}td,th{padding:7px 6px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--dim);font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:600}td.n{text-align:right;color:#fff}
+.bar{height:4px;background:var(--line);border-radius:2px;margin-top:4px}.bar i{display:block;height:100%;background:var(--grn);border-radius:2px;width:0}
+td a{color:var(--txt);text-decoration:none}td a:hover{color:var(--grn)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{padding:14px;display:flex;flex-direction:column;gap:10px}.card .t{display:flex;justify-content:space-between;align-items:center;gap:8px}.card h3{margin:0;font-size:15px}
+.pill{font:700 10px/1 ui-monospace,Consolas,monospace;letter-spacing:.08em;text-transform:uppercase;padding:5px 7px;border-radius:999px;border:1px solid}
+.pill.live{color:var(--grn);border-color:rgba(43,255,136,.4)}.pill.hold{color:var(--amb);border-color:rgba(255,176,32,.45)}.pill.pend{color:var(--cy);border-color:rgba(57,208,255,.4)}
+.card .big{font-size:30px;color:#fff}.card .sub{color:var(--dim);font-size:12px}.card .acts{display:flex;gap:8px;margin-top:auto}.card .acts a{flex:1;text-align:center}
+.foot{color:var(--dim);font-size:12px;padding:0 18px 18px;max-width:1800px;margin:0 auto}
+#err{color:var(--amb)}
+</style></head>
+<body>
+<header>
+ <span class="brand mono">MSLOBOART // LIVE TRAFFIC HUD</span>
+ <span class="chip mono"><span class="dot" id="netdot"></span><span id="net">CONNECTING</span></span>
+ <span class="chip mono" id="clock">--:--:-- CST</span>
+ <span class="chip mono">NEXT REFRESH <b id="cd">60s</b></span>
+ <span class="sp"></span>
+ <button id="refresh" type="button">Refresh Now</button>
+ <button id="ignore" type="button" class="ghost">Ignore My Visits On This PC: OFF</button>
+ <a class="btn ghost" href="https://msloboart.goatcounter.com" target="_blank" rel="noopener">Full GoatCounter Charts &amp; Referrers &rarr;</a>
+</header>
+<main>
+ <section class="kpis">
+  <div class="kpi"><div class="l">Total Site Pageviews</div><div class="v mono" id="k-total">&ndash;</div><div class="s mono" id="k-total-s">all-time, GoatCounter TOTAL</div></div>
+  <div class="kpi"><div class="l">Outbound Shop Clicks</div><div class="v mono" id="k-out">&ndash;</div><div class="s">sum of all /out/&lt;shop&gt; events</div></div>
+  <div class="kpi"><div class="l">Interactive Tool Uses</div><div class="v mono" id="k-tools">&ndash;</div><div class="s">Visualizer + Room Check + Matcher + Rooms + Wallpapers</div></div>
+  <div class="kpi"><div class="l">Active Live Storefronts</div><div class="v mono" id="k-live">&ndash;</div><div class="s" id="k-live-s"></div></div>
+ </section>
+ <section class="grid2">
+  <div class="panel"><h2>Funnel &amp; Top Pages</h2><table><thead><tr><th>Page</th><th style="text-align:right">Views</th><th style="text-align:right">Unique</th></tr></thead><tbody id="pages"></tbody></table></div>
+  <div class="panel"><h2>All Sites &amp; Print Shops Command Grid</h2><div class="cards" id="cards"></div></div>
+ </section>
+ <div id="err" class="mono"></div>
+</main>
+<div class="foot">Every number is fetched live from GoatCounter's public counter API. A real 0 means nobody has hit that path yet. This page loads no tracker and never counts itself. <span class="mono" id="upd"></span></div>
+<script>
+(function(){
+'use strict';
+var GC='https://msloboart.goatcounter.com/counter/';
+var BASE='/msloboart/';
+var PAGES=[
+ ['Home',BASE,'https://alwaysjungle.github.io/msloboart/'],
+ ['Wall Visualizer',BASE+'visualizer/','https://alwaysjungle.github.io/msloboart/visualizer/'],
+ ['Room Color Match',BASE+'room-check/','https://alwaysjungle.github.io/msloboart/room-check/'],
+ ['Room & Gift Matcher',BASE+'matcher/','https://alwaysjungle.github.io/msloboart/matcher/'],
+ ['Room Blueprints',BASE+'rooms/','https://alwaysjungle.github.io/msloboart/rooms/'],
+ ['Free Wallpapers',BASE+'wallpapers/','https://alwaysjungle.github.io/msloboart/wallpapers/'],
+ ['Collections Hub',BASE+'collections/','https://alwaysjungle.github.io/msloboart/collections/'],
+ ['Embed Widget',BASE+'embed/widget.html','https://alwaysjungle.github.io/msloboart/embed/widget.html']
+];
+var TOOLS=[BASE+'visualizer/',BASE+'room-check/',BASE+'matcher/',BASE+'rooms/',BASE+'wallpapers/'];
+/* status: live = public store URL verified; hold = blocked; pend = listed, public URL not yet confirmed */
+var SHOPS=[
+ {n:'MSloboArt Main Site',k:[],status:'live',store:'https://alwaysjungle.github.io/msloboart/',stats:'https://msloboart.goatcounter.com',note:'Gallery, tools, guides'},
+ {n:'Fine Art America',k:['fineartamerica','pixels'],status:'live',store:'https://fineartamerica.com/profiles/msloboart',stats:'https://fineartamerica.com/controlpanel/statistics.html',note:'Incl. Pixels.com clicks'},
+ {n:'Zazzle',k:['zazzle'],status:'live',store:'https://www.zazzle.com/store/msloboart',stats:'https://www.zazzle.com/my/dashboard',note:'Store + earnings'},
+ {n:'Darkroom',k:['darkroom'],status:'live',store:'https://msloboart.darkroom.com',stats:'https://msloboart.darkroom.com/admin',note:'Framed prints'},
+ {n:'Art Heroes',k:['artheroes'],status:'live',store:'https://www.artheroes.com/en/shop/MSloboArt/240489',stats:'https://www.artheroes.com/en/myartheroes',note:'Artist shop'},
+ {n:'TeePublic',k:['teepublic'],status:'live',store:'https://www.teepublic.com/user/msloboart',stats:'https://www.teepublic.com/dashboard',note:'Posters & art prints'},
+ {n:'Threadless',k:['threadless'],status:'live',store:'https://msloboart.threadless.com',stats:'https://www.threadless.com/artist-shops/',note:'Artist shop'},
+ {n:'ArtPal',k:['artpal'],status:'live',store:'https://www.artpal.com/msloboart',stats:'https://www.artpal.com/login',note:'Gallery'},
+ {n:'ArtMajeur',k:['artmajeur'],status:'pend',store:'https://www.artmajeur.com/en/login',stats:'https://www.artmajeur.com/en/login',note:'Account live; public profile URL not confirmed yet'},
+ {n:'DeviantArt',k:['deviantart'],status:'live',store:'https://www.deviantart.com/msloboart',stats:'https://www.deviantart.com/studio',note:'9 live prints'},
+ {n:'Pinterest Business',k:['pinterest'],status:'hold',store:'https://www.pinterest.com/msloboart/',stats:'https://analytics.pinterest.com/',note:'429 Cloud-IP Hold'}
+];
+var PILL={live:'Live',hold:'429 Cloud-IP Hold',pend:'Listed'};
+function $(id){return document.getElementById(id)}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function num(v){var n=parseInt(String(v==null?'0':v).replace(/[^0-9]/g,''),10);return isFinite(n)?n:0}
+function fmt(n){return n.toLocaleString('en-US')}
+var errors=0;
+function counter(path){
+ /* 404 = GoatCounter has never recorded this path -> real 0 */
+ return fetch(GC+encodeURIComponent(path)+'.json?t='+Date.now(),{cache:'no-store',mode:'cors'}).then(function(r){
+  if(r.status===404) return {count:0,unique:0};
+  if(!r.ok) throw new Error('HTTP '+r.status);
+  return r.json().then(function(j){return {count:num(j.count),unique:num(j.count_unique)}});
+ }).catch(function(e){errors++;return {count:0,unique:0,err:String(e.message||e)}});
+}
+function outCount(key){ /* GoatCounter may store event paths with or without the leading slash */
+ return Promise.all([counter('out/'+key),counter('/out/'+key)]).then(function(a){return a[0].count+a[1].count});
+}
+var shopKeys=[];SHOPS.forEach(function(s){s.k.forEach(function(k){shopKeys.push(k)})});
+function renderCards(clicks){
+ var live=0,html='';
+ SHOPS.forEach(function(s){
+  if(s.status==='live')live++;
+  var c=s.k.length?s.k.reduce(function(t,k){return t+(clicks[k]||0)},0):null;
+  html+='<div class="card"><div class="t"><h3>'+esc(s.n)+'</h3><span class="pill '+s.status+'"><span class="dot '+(s.status==='live'?'g':s.status==='hold'?'a':'')+'"></span> '+esc(PILL[s.status])+'</span></div>'+
+   '<div><div class="big mono">'+(c===null?'&ndash;':fmt(c))+'</div><div class="sub">'+(c===null?'home of the tracker (see KPIs)':'outbound clicks from MSloboArt')+' &middot; '+esc(s.note)+'</div></div>'+
+   '<div class="acts"><a class="btn" href="'+esc(s.store)+'" target="_blank" rel="noopener">Open Store</a><a class="btn ghost" href="'+esc(s.stats)+'" target="_blank" rel="noopener">Open Stats</a></div></div>';
+ });
+ $('cards').innerHTML=html;$('k-live').textContent=String(live);
+ $('k-live-s').textContent=live+' live of '+SHOPS.length+' channels ('+SHOPS.filter(function(s){return s.status!=='live'}).map(function(s){return s.n}).join(', ')+' pending)';
+}
+var busy=false;
+function refresh(){
+ if(busy)return;busy=true;errors=0;$('net').textContent='SYNCING';$('netdot').className='dot a';
+ var pTotal=counter('TOTAL');
+ var pPages=Promise.all(PAGES.map(function(p){return counter(p[1])}));
+ var pOut=Promise.all(shopKeys.map(outCount));
+ Promise.all([pTotal,pPages,pOut]).then(function(r){
+  var total=r[0],pages=r[1],outs=r[2],clicks={},outSum=0;
+  shopKeys.forEach(function(k,i){clicks[k]=outs[i];outSum+=outs[i]});
+  $('k-total').textContent=fmt(total.count);$('k-total-s').textContent=fmt(total.unique)+' unique visitors, all-time';
+  $('k-out').textContent=fmt(outSum);
+  var toolSum=0,max=1;PAGES.forEach(function(p,i){if(TOOLS.indexOf(p[1])>=0)toolSum+=pages[i].count;max=Math.max(max,pages[i].count)});
+  $('k-tools').textContent=fmt(toolSum);
+  $('pages').innerHTML=PAGES.map(function(p,i){var v=pages[i];return '<tr><td><a href="'+p[2]+'" target="_blank" rel="noopener">'+esc(p[0])+'</a><div class="bar"><i style="width:'+Math.round(100*v.count/max)+'%"></i></div></td><td class="n mono">'+fmt(v.count)+'</td><td class="n mono">'+fmt(v.unique)+'</td></tr>'}).join('');
+  renderCards(clicks);
+  $('net').textContent=errors?'PARTIAL ('+errors+' failed)':'LIVE';$('netdot').className='dot '+(errors?'a':'g');
+  $('err').textContent=errors?'Some counters could not be fetched; they show 0 until the next refresh.':'';
+  $('upd').textContent='Last sync '+cst(new Date());
+ }).finally(function(){busy=false;left=60;});
+}
+function cst(d){return d.toLocaleTimeString('en-US',{timeZone:'America/Chicago',hour12:false})+' '+(new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',timeZoneName:'short'}).formatToParts(d).filter(function(x){return x.type==='timeZoneName'})[0]||{value:'CT'}).value}
+var left=60;
+setInterval(function(){$('clock').textContent=cst(new Date());left--;if(left<=0){left=60;refresh()}$('cd').textContent=left+'s'},1000);
+$('clock').textContent=cst(new Date());
+$('refresh').addEventListener('click',refresh);
+function syncIgnore(){var on=false;try{on=localStorage.getItem('mslobo_ignore_me')==='1'}catch(e){}var b=$('ignore');b.textContent='Ignore My Visits On This PC: '+(on?'ON':'OFF');b.className=on?'on':'ghost'}
+$('ignore').addEventListener('click',function(){try{if(localStorage.getItem('mslobo_ignore_me')==='1'){localStorage.removeItem('mslobo_ignore_me');localStorage.removeItem('skipgc')}else{localStorage.setItem('mslobo_ignore_me','1');localStorage.setItem('skipgc','t')}}catch(e){}syncIgnore()});
+syncIgnore();renderCards({});refresh();
+})();
+</script>
+</body></html>
