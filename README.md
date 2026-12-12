@@ -38,7 +38,7 @@ Prints are made to order by each shop's own print partner and ship from there.
 - [Darkroom](https://msloboart.darkroom.com?utm_source=site&utm_medium=readme&utm_campaign=github): fine-art prints
 
 ## Follow
-[MSloboArt Dispatch (Substack)](https://msloboart.substack.com?utm_source=site&utm_medium=readme&utm_campaign=github) · [Pinterest](https://www.pinterest.com/msloboart/?utm_source=site&utm_medium=readme&utm_campaign=github) · [DeviantArt](https://www.deviantart.com/msloboart?utm_source=site&utm_medium=readme&utm_campaign=github)
+[Pinterest](https://www.pinterest.com/msloboart/?utm_source=site&utm_medium=readme&utm_campaign=github) · [DeviantArt](https://www.deviantart.com/msloboart?utm_source=site&utm_medium=readme&utm_campaign=github)
 
 ---
 Fine-art digital prints, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order. The images in this repository are web previews only. © M. Slobo / MSloboArt. All rights reserved.

@@ -176,7 +176,7 @@ eld=[{"@context":"https://schema.org","@type":"WebPage","name":em_title,"url":SI
 wr(os.path.join(S,'embed','index.html'),head(em_title,em_desc,'embed/',img('longhorn-thunder'),eld,ECSS)+header('em-page')+ebody+FOOT+'<script src="%sassets/embed-page.js?v=18" defer></script></body></html>'%BP)
 # ---------- 4. nav, footer, home ----------
 NAV18='<a class="rbn" href="%srooms/">Room Blueprints</a>'%BP
-FOOT18=' · <a href="%srooms/">Room Blueprints</a> · <a href="%strade/#spec">Designer Spec Sheets</a> · <a href="%sembed/">Embed widget</a>'%(BP,BP,BP)
+FOOT18=' · <a href="%srooms/">Room Blueprints</a> · <a href="%sembed/">Embed widget</a>'%(BP,BP)
 css=rd(os.path.join(S,'assets','site.css'))
 if '/* w18-nav */' not in css:wr(os.path.join(S,'assets','site.css'),css.rstrip('\n')+'\n/* w18-nav */.nav a.rbn{color:var(--sig);font-weight:600}/* /w18-nav */\n')
 navn=footn=0
@@ -193,7 +193,7 @@ for f in glob.glob(S+'/**/*.html',recursive=True):
         t=re.sub(r'<nav class="nav">.*?</nav>',nf,t,count=1,flags=re.S)
         if 'class="rbn"' in t:navn+=1
         if '<footer class="foot">' in t and 'Designer Spec Sheets' not in t:
-            t=re.sub(r'(<footer class="foot">.*?<a href="[^"]*trade/">Trade</a>)',lambda m:m.group(1)+FOOT18,t,count=1,flags=re.S)
+            t=re.sub(r'(<footer class="foot">.*?Texas, USA)',lambda m:m.group(1)+FOOT18,t,count=1,flags=re.S)
         if 'Designer Spec Sheets' in t:footn+=1
     if t!=o:wr(f,t)
 hp=os.path.join(S,'index.html');t=rd(hp)

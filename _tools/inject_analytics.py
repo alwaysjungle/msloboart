@@ -7,6 +7,9 @@ SITE = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.pat
 SITE = os.path.normpath(SITE)
 if os.path.basename(SITE) == '_tools':
     SITE = os.path.dirname(SITE)
+import subprocess
+_nc = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'nav_cleanup.py')
+if os.path.exists(_nc): subprocess.run([sys.executable, _nc, SITE], check=False)  # strip Substack + /trade/ nav links first
 SNIPPET = ('<!-- mslobo-analytics -->'
            '<script data-goatcounter="https://msloboart.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
            '<script defer src="/msloboart/assets/track.js"></script>'
