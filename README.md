@@ -22,4 +22,4 @@ Static gallery site for **M. Slobo**: 56 signed wall-art prints in four series (
 
 [MSloboArt Dispatch on Substack](https://msloboart.substack.com?utm_source=site&utm_medium=readme&utm_campaign=github) · [Pinterest](https://www.pinterest.com/msloboart/?utm_source=site&utm_medium=readme&utm_campaign=github)
 
-Images here are web previews only. Artwork made with AI-assisted tools, art-directed by M. Slobo, finished with painterly drips and gold flecks, and signed M. Slobo. Prints, not original paintings. © M. Slobo / MSloboArt. All rights reserved.
+Images here are web previews only. Fine-art digital prints, art-directed and signed by M. Slobo, with painterly drips and gold flecks. Printed to order. © M. Slobo / MSloboArt. All rights reserved.
