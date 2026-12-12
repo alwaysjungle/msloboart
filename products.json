@@ -13,7 +13,10 @@
   "feed": "https://alwaysjungle.github.io/msloboart/feed.xml",
   "room_color_match": "https://alwaysjungle.github.io/msloboart/room-check/",
   "free_wallpapers": "https://alwaysjungle.github.io/msloboart/wallpapers/",
-  "palettes": "https://alwaysjungle.github.io/msloboart/assets/palettes.json"
+  "palettes": "https://alwaysjungle.github.io/msloboart/assets/palettes.json",
+  "room_blueprints": "https://alwaysjungle.github.io/msloboart/rooms/",
+  "designer_spec_sheets": "https://alwaysjungle.github.io/msloboart/trade/#spec",
+  "embed_widget": "https://alwaysjungle.github.io/msloboart/embed/"
  },
  "prints": [
   {
@@ -5765,6 +5768,381 @@
      "hex": "#6f5a9e",
      "name": "violet blue",
      "share": 0.1076
+    }
+   ]
+  }
+ ],
+ "room_blueprints": [
+  {
+   "id": "permian-executive-boardroom",
+   "name": "Permian Executive Boardroom",
+   "url": "https://alwaysjungle.github.io/msloboart/rooms/#permian-executive-boardroom",
+   "preview_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=pumpjack-dawn,pumpjack-noon,pumpjack-night&room=office&frame=canvas",
+   "prints": [
+    "pumpjack-dawn",
+    "pumpjack-noon",
+    "pumpjack-night"
+   ],
+   "group_width_in": 79.7,
+   "recommended_wall_in": 120,
+   "spacing_in": 4,
+   "room_total_usd": 174.0,
+   "total_note": "Sum of the lowest verified starting price per print (includes \"from\" prices)",
+   "items": [
+    {
+     "slug": "pumpjack-dawn",
+     "plan_size_in": [
+      23.9,
+      32
+     ],
+     "price": "from $58",
+     "shop": "Pixels",
+     "buy_url": "https://msloboart.pixels.com/featured/pumpjack-dawn-pumpjack-oil-field-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=rooms"
+    },
+    {
+     "slug": "pumpjack-noon",
+     "plan_size_in": [
+      23.9,
+      32
+     ],
+     "price": "from $58",
+     "shop": "Pixels",
+     "buy_url": "https://msloboart.pixels.com/featured/pumpjack-noon-pumpjack-oil-field-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=rooms"
+    },
+    {
+     "slug": "pumpjack-night",
+     "plan_size_in": [
+      23.9,
+      32
+     ],
+     "price": "from $58",
+     "shop": "Pixels",
+     "buy_url": "https://msloboart.pixels.com/featured/pumpjack-night-pumpjack-oil-field-wall-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=rooms"
+    }
+   ]
+  },
+  {
+   "id": "modern-texas-ranch-living-room",
+   "name": "Modern Texas Ranch Living Room",
+   "url": "https://alwaysjungle.github.io/msloboart/rooms/#modern-texas-ranch-living-room",
+   "preview_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=longhorn-thunder,wild-horses-of-the-plains,roadrunner-sunrise&room=living&frame=canvas",
+   "prints": [
+    "longhorn-thunder",
+    "wild-horses-of-the-plains",
+    "roadrunner-sunrise"
+   ],
+   "group_width_in": 76.3,
+   "recommended_wall_in": 120,
+   "spacing_in": 3,
+   "room_total_usd": 56.0,
+   "total_note": "Sum of the lowest verified starting price per print",
+   "items": [
+    {
+     "slug": "longhorn-thunder",
+     "plan_size_in": [
+      17.9,
+      24
+     ],
+     "price": "$10",
+     "shop": "TeePublic",
+     "buy_url": "https://www.teepublic.com/poster-and-art/103458725-longhorn-thunder?utm_source=msloboart&utm_medium=gallery&utm_campaign=rooms"
+    },
+    {
+     "slug": "wild-horses-of-the-plains",
+     "plan_size_in": [
+      35.8,
+      24
+     ],
+     "price": "$23",
+     "shop": "Threadless",
+     "buy_url": "https://msloboart.threadless.com/designs/wild-horses-of-the-plains?utm_source=msloboart&utm_medium=gallery&utm_campaign=rooms"
+    },
+    {
+     "slug": "roadrunner-sunrise",
+     "plan_size_in": [
+      16.7,
+      24
+     ],
+     "price": "$23",
+     "shop": "Threadless",
+     "buy_url": "https://msloboart.threadless.com/designs/roadrunner-sunrise?utm_source=msloboart&utm_medium=gallery&utm_campaign=rooms"
+    }
+   ]
+  },
+  {
+   "id": "hill-country-luxury-airbnb-suite",
+   "name": "Hill Country Luxury Airbnb Suite",
+   "url": "https://alwaysjungle.github.io/msloboart/rooms/#hill-country-luxury-airbnb-suite",
+   "preview_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=lone-oak-at-dusk,cypress-creek,mockingbird-song&room=bedroom&frame=canvas",
+   "prints": [
+    "lone-oak-at-dusk",
+    "cypress-creek",
+    "mockingbird-song"
+   ],
+   "group_width_in": 59.8,
+   "recommended_wall_in": 90,
+   "spacing_in": 3,
+   "room_total_usd": 30.0,
+   "total_note": "Sum of the lowest verified starting price per print",
+   "items": [
+    {
+     "slug": "lone-oak-at-dusk",
+     "plan_size_in": [
+      17.9,
+      24
+     ],
+     "price": "$10",
+     "shop": "TeePublic",
+     "buy_url": "https://www.teepublic.com/poster-and-art/103458571-lone-oak-at-dusk?utm_source=msloboart&utm_medium=gallery&utm_campaign=rooms"
+    },
+    {
+     "slug": "cypress-creek",
+     "plan_size_in": [
+      17.9,
+      24
+     ],
+     "price": "$10",
+     "shop": "TeePublic",
+     "buy_url": "https://www.teepublic.com/poster-and-art/103469509-cypress-creek?utm_source=msloboart&utm_medium=gallery&utm_campaign=rooms"
+    },
+    {
+     "slug": "mockingbird-song",
+     "plan_size_in": [
+      17.9,
+      24
+     ],
+     "price": "$10",
+     "shop": "TeePublic",
+     "buy_url": "https://www.teepublic.com/poster-and-art/103469498-mockingbird-song?utm_source=msloboart&utm_medium=gallery&utm_campaign=rooms"
+    }
+   ]
+  },
+  {
+   "id": "minimalist-architects-study",
+   "name": "Minimalist Architect’s Study",
+   "url": "https://alwaysjungle.github.io/msloboart/rooms/#minimalist-architects-study",
+   "preview_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=lone-star-pumpjack,into-the-pines,armadillo-moon&room=loft&frame=canvas",
+   "prints": [
+    "lone-star-pumpjack",
+    "into-the-pines",
+    "armadillo-moon"
+   ],
+   "group_width_in": 58.5,
+   "recommended_wall_in": 90,
+   "spacing_in": 2.5,
+   "room_total_usd": 104.0,
+   "total_note": "Sum of the lowest verified starting price per print (includes \"from\" prices)",
+   "items": [
+    {
+     "slug": "lone-star-pumpjack",
+     "plan_size_in": [
+      17.9,
+      24
+     ],
+     "price": "from $58",
+     "shop": "Pixels",
+     "buy_url": "https://msloboart.pixels.com/featured/lone-star-pumpjack-pumpjack-oil-field-wall-art-by-m-slobo-lone-star-pumpjack.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=rooms"
+    },
+    {
+     "slug": "into-the-pines",
+     "plan_size_in": [
+      17.9,
+      24
+     ],
+     "price": "$23",
+     "shop": "Threadless",
+     "buy_url": "https://msloboart.threadless.com/designs/into-the-pines?utm_source=msloboart&utm_medium=gallery&utm_campaign=rooms"
+    },
+    {
+     "slug": "armadillo-moon",
+     "plan_size_in": [
+      17.6,
+      24
+     ],
+     "price": "$23",
+     "shop": "Threadless",
+     "buy_url": "https://msloboart.threadless.com/designs/armadillo-moon?utm_source=msloboart&utm_medium=gallery&utm_campaign=rooms"
+    }
+   ]
+  },
+  {
+   "id": "bold-western-lounge-man-cave",
+   "name": "Bold Western Lounge & Man Cave",
+   "url": "https://alwaysjungle.github.io/msloboart/rooms/#bold-western-lounge-man-cave",
+   "preview_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=brave,bold,free&room=loft&frame=canvas",
+   "prints": [
+    "brave",
+    "bold",
+    "free"
+   ],
+   "group_width_in": 77.7,
+   "recommended_wall_in": 120,
+   "spacing_in": 3,
+   "room_total_usd": 174.0,
+   "total_note": "Sum of the lowest verified starting price per print (includes \"from\" prices)",
+   "items": [
+    {
+     "slug": "brave",
+     "plan_size_in": [
+      23.9,
+      32
+     ],
+     "price": "from $58",
+     "shop": "Pixels",
+     "buy_url": "https://msloboart.pixels.com/featured/brave-brave-word-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=rooms"
+    },
+    {
+     "slug": "bold",
+     "plan_size_in": [
+      23.9,
+      32
+     ],
+     "price": "from $58",
+     "shop": "Pixels",
+     "buy_url": "https://msloboart.pixels.com/featured/bold-bold-word-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=rooms"
+    },
+    {
+     "slug": "free",
+     "plan_size_in": [
+      23.9,
+      32
+     ],
+     "price": "from $58",
+     "shop": "Pixels",
+     "buy_url": "https://msloboart.pixels.com/featured/free-free-word-art-by-m-slobo-michael-slobodzian.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=rooms"
+    }
+   ]
+  },
+  {
+   "id": "coastal-gulf-retreat",
+   "name": "Coastal Gulf Retreat",
+   "url": "https://alwaysjungle.github.io/msloboart/rooms/#coastal-gulf-retreat",
+   "preview_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=gulf-sail,great-blue-heron&room=living&frame=canvas",
+   "prints": [
+    "gulf-sail",
+    "great-blue-heron"
+   ],
+   "group_width_in": 56.7,
+   "recommended_wall_in": 90,
+   "spacing_in": 3,
+   "room_total_usd": 33.0,
+   "total_note": "Sum of the lowest verified starting price per print",
+   "items": [
+    {
+     "slug": "gulf-sail",
+     "plan_size_in": [
+      35.8,
+      24
+     ],
+     "price": "$23",
+     "shop": "Threadless",
+     "buy_url": "https://msloboart.threadless.com/designs/gulf-sail?utm_source=msloboart&utm_medium=gallery&utm_campaign=rooms"
+    },
+    {
+     "slug": "great-blue-heron",
+     "plan_size_in": [
+      17.9,
+      24
+     ],
+     "price": "$10",
+     "shop": "TeePublic",
+     "buy_url": "https://www.teepublic.com/poster-and-art/103469485-great-blue-heron?utm_source=msloboart&utm_medium=gallery&utm_campaign=rooms"
+    }
+   ]
+  },
+  {
+   "id": "prairie-heritage-dining-room",
+   "name": "Prairie Heritage Dining Room",
+   "url": "https://alwaysjungle.github.io/msloboart/rooms/#prairie-heritage-dining-room",
+   "preview_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=wild-horses-run,porch-window-breeze,monarch-migration&room=living&frame=canvas",
+   "prints": [
+    "wild-horses-run",
+    "porch-window-breeze",
+    "monarch-migration"
+   ],
+   "group_width_in": 77.6,
+   "recommended_wall_in": 120,
+   "spacing_in": 3,
+   "room_total_usd": 43.0,
+   "total_note": "Sum of the lowest verified starting price per print",
+   "items": [
+    {
+     "slug": "wild-horses-run",
+     "plan_size_in": [
+      17.9,
+      24
+     ],
+     "price": "$10",
+     "shop": "TeePublic",
+     "buy_url": "https://www.teepublic.com/poster-and-art/103458679-wild-horses-run?utm_source=msloboart&utm_medium=gallery&utm_campaign=rooms"
+    },
+    {
+     "slug": "porch-window-breeze",
+     "plan_size_in": [
+      35.8,
+      24
+     ],
+     "price": "$23",
+     "shop": "Threadless",
+     "buy_url": "https://msloboart.threadless.com/designs/porch-window-breeze?utm_source=msloboart&utm_medium=gallery&utm_campaign=rooms"
+    },
+    {
+     "slug": "monarch-migration",
+     "plan_size_in": [
+      17.9,
+      24
+     ],
+     "price": "$10",
+     "shop": "TeePublic",
+     "buy_url": "https://www.teepublic.com/poster-and-art/103469505-monarch-migration?utm_source=msloboart&utm_medium=gallery&utm_campaign=rooms"
+    }
+   ]
+  },
+  {
+   "id": "founders-focus-office",
+   "name": "Founder’s Focus Office",
+   "url": "https://alwaysjungle.github.io/msloboart/rooms/#founders-focus-office",
+   "preview_url": "https://alwaysjungle.github.io/msloboart/visualizer/?art=rise,grit,forward&room=office&frame=canvas",
+   "prints": [
+    "rise",
+    "grit",
+    "forward"
+   ],
+   "group_width_in": 59.8,
+   "recommended_wall_in": 90,
+   "spacing_in": 3,
+   "room_total_usd": 174.0,
+   "total_note": "Sum of the lowest verified starting price per print (includes \"from\" prices)",
+   "items": [
+    {
+     "slug": "rise",
+     "plan_size_in": [
+      17.9,
+      24
+     ],
+     "price": "from $58",
+     "shop": "Pixels",
+     "buy_url": "https://msloboart.pixels.com/featured/rise-rise-word-art-by-m-slobo-rise.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=rooms"
+    },
+    {
+     "slug": "grit",
+     "plan_size_in": [
+      17.9,
+      24
+     ],
+     "price": "from $58",
+     "shop": "Pixels",
+     "buy_url": "https://msloboart.pixels.com/featured/grit-grit-word-art-by-m-slobo-grit.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=rooms"
+    },
+    {
+     "slug": "forward",
+     "plan_size_in": [
+      17.9,
+      24
+     ],
+     "price": "from $58",
+     "shop": "Pixels",
+     "buy_url": "https://msloboart.pixels.com/featured/forward-forward-word-art-by-m-slobo-forward.html?utm_source=msloboart&utm_medium=gallery&utm_campaign=rooms"
     }
    ]
   }
