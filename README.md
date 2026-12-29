@@ -22,7 +22,7 @@
 Every print has its own page and a "story of this print" record, and is available in 8 languages: [EN](https://alwaysjungle.github.io/msloboart/) · [DE](https://alwaysjungle.github.io/msloboart/de/) · [FR](https://alwaysjungle.github.io/msloboart/fr/) · [ES](https://alwaysjungle.github.io/msloboart/es/) · [IT](https://alwaysjungle.github.io/msloboart/it/) · [JA](https://alwaysjungle.github.io/msloboart/ja/) · [KO](https://alwaysjungle.github.io/msloboart/ko/) · [AR](https://alwaysjungle.github.io/msloboart/ar/)
 
 ## Explore
-- [All collections](https://alwaysjungle.github.io/msloboart/collections/) · [Wall preview](https://alwaysjungle.github.io/msloboart/#wall) · [Find your print (quiz)](https://alwaysjungle.github.io/msloboart/quiz/) · [Holiday Gift Guide](https://alwaysjungle.github.io/msloboart/gifts/)
+- [All collections](https://alwaysjungle.github.io/msloboart/collections/) · [Wall preview](https://alwaysjungle.github.io/msloboart/#wall) · [Find your print (quiz)](https://alwaysjungle.github.io/msloboart/quiz/) · [Gift Guide](https://alwaysjungle.github.io/msloboart/gifts/)
 - [Trade & interior designers](https://alwaysjungle.github.io/msloboart/trade/) ([Trade Lookbook PDF](https://alwaysjungle.github.io/msloboart/trade/MSloboArt_Trade_Lookbook_2026.pdf)) · [Licensing](https://alwaysjungle.github.io/msloboart/licensing/) · [Press kit](https://alwaysjungle.github.io/msloboart/press/)
 - [RSS: new prints](https://alwaysjungle.github.io/msloboart/feed.xml)
 
